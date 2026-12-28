@@ -1,6 +1,6 @@
 # E-Commerce DataOps & AI Automation Platform — Requirements
 
-**Status:** Core CSV-to-SQLite ETL, report exports, read-only Streamlit dashboard, native/ECharts visualizations, deterministic local workflows, versioned events, and optional webhook boundaries implemented. Manus/n8n configuration, remote CI, and deployment remain unverified. Browser upload, typed staging, SQL analytical views, active-run pointer, and run-history UI remain deferred.
+**Status:** Core CSV-to-SQLite ETL, report exports, read-only Streamlit dashboard, native/ECharts visualizations, deterministic local workflows, versioned events, and optional webhook boundaries implemented. A synthetic demo is deployed at [Streamlit Community Cloud](https://ecommerce-dataops-automation.streamlit.app/). Manus/n8n configuration, remote CI, and full interactive verification of the hosted deployment remain unverified. Browser upload, typed staging, SQL analytical views, active-run pointer, and run-history UI remain deferred.
 **Scope:** A small, single-user e-commerce data consolidation and reporting MVP
 **Data policy:** Project fixtures, tests, screenshots, and demonstrations use synthetic data only.
 

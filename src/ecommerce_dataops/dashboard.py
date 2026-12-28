@@ -441,6 +441,8 @@ def main() -> None:
 
     if data.database_warning:
         st.sidebar.warning(data.database_warning)
+    elif data.latest_run is None:
+        st.sidebar.info("Showing available CSV exports. SQLite run metadata is not available.")
     st.sidebar.header("Global filters")
     bounds = combined_date_bounds(
         (data.sales, "order_date"),

@@ -187,7 +187,7 @@ The CLI adds best-effort lifecycle events to `outputs/automation/automation.sqli
 uv run --python 3.14.6 streamlit run app.py
 ```
 
-Open the local URL printed by Streamlit. The five sections are Executive Overview, Sales Analytics, Marketing Analytics, Data Quality, and Data Export. The dashboard reads pipeline CSV exports and uses SQLite run metadata to select a matching snapshot. If SQLite is unavailable or unreadable, it warns and falls back to the flat CSV exports. The dashboard is read-only; it does not accept uploads, launch ETL, or persist edits.
+Open the local URL printed by Streamlit. The five sections are Executive Overview, Sales Analytics, Marketing Analytics, Data Quality, and Data Export. The dashboard reads pipeline CSV exports and uses SQLite run metadata to select a matching snapshot. If the SQLite file is absent, it displays a neutral informational note and uses the flat CSV exports; this is expected on Streamlit Community Cloud, where the local database is not committed. A genuine SQLite read error remains a warning, while the CSV reports stay available. The dashboard is read-only; it does not accept uploads, launch ETL, or persist edits.
 
 The sidebar shows global filters.
 
@@ -296,18 +296,18 @@ Run the commands from the repository root after `uv sync`. `pytest.ini` configur
 - **Import error:** confirm that `.venv` is synchronized from `uv.lock`; run tests via `uv run` from the project root.
 - **Rejected rows:** inspect `outputs/quality_report.csv` and `outputs/rejected_records.csv` for source row numbers and rule codes.
 - **Dashboard reports missing exports:** run the ETL with `uv run --python 3.14.6 python scripts/run_pipeline.py` using the selected fixture set.
-- **Dashboard warns about missing SQLite:** CSV fallback remains available, but latest-run metadata is unavailable.
+- **SQLite file is absent on Community Cloud:** this is expected. The sidebar shows an informational note and the dashboard reads the committed CSV reports in `outputs/`; no ETL run or SQLite setup is needed for the hosted demo. For a local pipeline run, use the ETL command above if you need SQLite run metadata.
 - **Webhook delivery is pending:** verify provider, enablement, HTTPS URL, auth header, and private credential. Never print or share the credential. Replay only after verifying the destination.
 - **Unexpected currency totals:** inspect accepted currency codes and the policy in [data quality rules](data_quality_rules.md). Currency conversion is not implemented.
 
 ## Streamlit Community Cloud deployment
 
-A public repository has been created, an app has been deployed, and a live URL has been verified. 
+The public Streamlit Community Cloud app is available at [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). It uses repository `aymanibrahim/ecommerce-dataops-automation`, branch `main`, and root entrypoint `app.py`.
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ecommerce-dataops-automation.streamlit.app)
 
-Confirm whether the host preserves SQLite and generated files; a read-only synthetic CSV demonstration is not durable business storage. 
+The project pins local development to Python 3.14.6 and Community Cloud should be configured for Python 3.14. The Cloud selector chooses a minor version and may not guarantee the exact 3.14.6 patch; check the build logs if the patch-level runtime matters. `uv.lock` is the committed dependency lock used for Cloud builds. No Cloud secrets are required. The hosted app reads synthetic CSV files committed under `outputs/`; the missing local SQLite database is expected and is handled as an informational CSV fallback. Do not rely on the hosted filesystem for durable database or report storage.
 
-Review the official [Community Cloud deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) for the current platform requirements before attempting deployment.
+For current platform behavior, see the official [Community Cloud deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy), [dependency configuration](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies), and [Python-version guidance](https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app/upgrade-python).
 
 Do not deploy real business data without a separate security, privacy, retention, persistence, and access review.

@@ -32,7 +32,7 @@ flowchart LR
 4. `src/ecommerce_dataops/data_quality.py` applies field, key, currency, business, group, and same-run referential checks. `src/ecommerce_dataops/data_cleaner.py` separates accepted rows and a rejection ledger with source row numbers and stable rule codes.
 5. `src/ecommerce_dataops/transformations.py` derives financial measures and report aggregates. `attribution.py` checks explicit campaign claims against complete orders. `pipeline.py` independently recomputes eligible order amounts and validates the revenue split before publication. See [reconciliation rules](kpi_definitions.md) and [local timings](performance.md).
 6. A complete report snapshot is written to `outputs/runs/<run_id>/`. The SQLite business database is published in a transaction. Flat `outputs/*.csv` compatibility exports are refreshed afterward.
-7. `src/ecommerce_dataops/dashboard_data.py` uses latest-run metadata to select a corresponding snapshot. If database metadata is unavailable, the dashboard warns and falls back to flat CSVs.
+7. `src/ecommerce_dataops/dashboard_data.py` uses latest-run metadata to select a corresponding snapshot. If the SQLite file is absent, the dashboard shows a neutral information note and reads the flat CSV exports; this CSV-only mode is expected on Streamlit Community Cloud. Genuine SQLite read errors remain warnings.
 
 The dashboard is read-only. It has no upload form, does not start ETL, and does not change stored data.
 

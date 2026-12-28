@@ -2,9 +2,9 @@
 
 ## Current scope
 
-This is a local, single-user portfolio implementation built with synthetic data. It has a batch ETL pipeline, read-only dashboard, deterministic report workflows, a versioned event envelope, SQLite execution/outbox logging, and optional outgoing webhook adapters. It has not been validated with real SME exports, production volumes, concurrent users, production security requirements, or live hosting.
+This is a single-user portfolio implementation built with synthetic data. It has a batch ETL pipeline, read-only dashboard, deterministic report workflows, a versioned event envelope, SQLite execution/outbox logging, and optional outgoing webhook adapters. A public Streamlit Community Cloud demo is deployed, but the project has not been validated with real SME exports, production volumes, concurrent users, production security requirements, or durable hosted storage.
 
-No public repository or live deployment has been created. The GitHub Actions workflow is authored but has not run on GitHub. Manus and n8n adapters and example workflow files have not been configured or executed in those services. No claim of production readiness is made.
+The public repository is [ecommerce-dataops-automation](https://github.com/aymanibrahim/ecommerce-dataops-automation) and the demo is [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). The GitHub Actions workflow is authored but has not run on GitHub. Manus and n8n adapters and example workflow files have not been configured or executed in those services. No claim of production readiness is made.
 
 ## Data ingestion and storage boundaries
 
@@ -54,7 +54,7 @@ Fixtures use synthetic IDs and contain no real customer records. IDs in a real s
 
 ## Deployment and verification
 
-A Streamlit Community Cloud path is documented for a synthetic demo, but no deployment has been performed and no live URL exists. SQLite databases are ignored and may not persist on hosted environments. Static CSV fallback does not provide durable business storage.
+The synthetic demo is deployed at [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). SQLite databases are ignored and are not included in the hosted deployment. When the file is absent, the dashboard shows an informational note and reads the committed CSV reports; that fallback is functional but is not durable business storage. The app's interactive hosted behavior and exact Cloud Python patch should be checked in Community Cloud before relying on deployment-specific details.
 
 The local Pytest suite and compile/dependency checks are the supported verification path. The authored GitHub Actions workflow must still be executed on a connected repository before any remote CI result can be claimed. Manus/n8n test imports, webhook authentication, recipient behavior, and schedule timezones remain to be verified by the user in those services.
 

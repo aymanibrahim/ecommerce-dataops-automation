@@ -16,7 +16,7 @@ flowchart LR
 
 This project uses synthetic sales, customer, product, and marketing CSVs to demonstrate traceable data validation, accepted/rejected record handling, SQLite storage, reconciled KPIs, an interactive dashboard, and deterministic reporting workflows.
 
-> **Scope:** The local pipeline, dashboard, local automation workflows, event validation/outbox, and test suite are implemented. Manus and n8n are optional integration templates and have not been configured or tested in those services. The GitHub Actions workflow is authored but has not run remotely. No public repository, live deployment, client outcome, or production-readiness claim is made.
+> **Scope:** The pipeline, dashboard, local automation workflows, event validation/outbox, and test suite are implemented. The public repository and Streamlit Community Cloud demo are available at [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). Manus and n8n remain optional templates that have not been configured or tested in those services. The GitHub Actions workflow is authored but has not run remotely. No client outcomes or production-readiness claims are made.
 
 ## Business problem and objectives
 
@@ -194,7 +194,7 @@ For a clean run, copy all four files from `data/synthetic/clean_reference/` inst
 
 ## Dashboard and visualizations
 
-The dashboard contains Executive Overview, Sales Analytics, Marketing Analytics, Data Quality, and Data Export sections. It reads pipeline CSV outputs and uses SQLite metadata to select a matching snapshot where available. If SQLite is unavailable, it warns and falls back to flat CSV files.
+The dashboard contains Executive Overview, Sales Analytics, Marketing Analytics, Data Quality, and Data Export sections. It reads pipeline CSV outputs and uses SQLite metadata to select a matching snapshot where available. If the SQLite file is absent, it shows a neutral information note and falls back to flat CSV files; this is expected for the hosted read-only demo, which uses committed synthetic reports. Actual SQLite read errors remain warnings.
 
 The sidebar shows global filters.
 
@@ -249,13 +249,13 @@ These screenshots show the local Streamlit dashboard with the synthetic demonstr
 
 ## Deployment and limitations
 
-Deployment has been performed with verified live URL
+The public Streamlit Community Cloud demo is available at:
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ecommerce-dataops-automation.streamlit.app)
 
- Confirm storage behavior before relying on local SQLite or generated files. A hosted synthetic demonstration is not durable business storage.
+The hosted app uses the committed synthetic CSV reports in `outputs/`. The local SQLite database is intentionally not committed; when it is absent, the sidebar explains that CSV reports are being used. The dashboard does not run ETL or persist writes in the hosted environment, and Community Cloud storage is not durable business storage. See the [deployment guide](docs/setup_guide.md) and [Streamlit Community Cloud documentation](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
 
-This is a local, single-user synthetic-data demonstration, not a production-ready service. It has no browser upload UI, persisted typed staging table, dedicated SQLite issue table, analytical SQL views, historical run selector, currency conversion, causal attribution modeling, authentication, durable hosting, or production-scale benchmark. External integrations, remote CI, publication, and deployment remain unverified. Do not use real business data without a separate security/privacy review.
+This is a public, single-user synthetic-data demonstration, not a production-ready service. It has no browser upload UI, persisted typed staging table, dedicated SQLite issue table, analytical SQL views, historical run selector, currency conversion, causal attribution modeling, authentication, durable hosting, or production-scale benchmark. External integrations and remote CI remain unverified. Do not use real business data without a separate security/privacy review.
 
 The repository includes an MIT License. Review the copyright attribution before publication; see [`LICENSE`](LICENSE).
 

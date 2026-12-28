@@ -60,7 +60,7 @@ This deterministic policy keeps the demo from summing unlike currency units, but
 
 ## Run publication and failure handling
 
-The loader and schema checks fail the run for structural or file-level problems. The pipeline requires at least one accepted customer, product, and sales row to publish. Marketing may have zero accepted rows without blocking sales publication. It writes a complete run-scoped report snapshot and then publishes SQLite rows transactionally; only after that does it update flat compatibility exports. The dashboard selects the snapshot associated with the latest SQLite metadata when possible, or warns and falls back to flat exports if the database is unavailable.
+The loader and schema checks fail the run for structural or file-level problems. The pipeline requires at least one accepted customer, product, and sales row to publish. Marketing may have zero accepted rows without blocking sales publication. It writes a complete run-scoped report snapshot and then publishes SQLite rows transactionally; only after that does it update flat compatibility exports. The dashboard selects the snapshot associated with the latest SQLite metadata when possible. If the SQLite file is absent, it displays a neutral information note and falls back to flat exports; a genuine SQLite read error remains a warning.
 
 ## Dashboard data-quality measures
 

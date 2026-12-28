@@ -71,10 +71,10 @@ def test_exact_money_and_date_channel_filters() -> None:
 def test_missing_database_is_nonfatal_when_exports_exist(tmp_path: Path) -> None:
     data = load_dashboard_data(OUTPUTS, tmp_path / "missing.sqlite3")
     assert data.latest_run is None
-    assert data.database_warning and "not found" in data.database_warning
+    assert data.database_warning is None
     metadata, warning = latest_run_metadata(tmp_path / "missing.sqlite3")
     assert metadata is None
-    assert warning is not None
+    assert warning is None
 
 
 def test_missing_exports_raise_actionable_error(tmp_path: Path) -> None:
@@ -104,7 +104,9 @@ def test_app_has_five_sections_filters_downloads_and_runs_without_database(monke
     assert any("marketing_reconciliation.csv" in button.label for button in app.get("download_button"))
     assert not any("The ECharts option already sets aria.label.description" in record.getMessage()
                    for record in caplog.records)
-    assert any("SQLite database not found" in warning.value for warning in app.warning)
+    assert not any("SQLite database not found" in warning.value for warning in app.warning)
+    assert any("Showing available CSV exports" in info.value for info in app.sidebar.info)
+    assert not any(str(tmp_path) in info.value for info in app.sidebar.info)
 
     full_sales = next(metric.value for metric in app.metric if metric.label == "Net sales")
     channel_filter = next(widget for widget in app.multiselect if widget.label == "Sales acquisition channels")

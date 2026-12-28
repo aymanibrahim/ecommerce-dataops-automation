@@ -63,10 +63,13 @@ def _read_frame(path: Path, dataset: str) -> pd.DataFrame:
 
 
 def latest_run_metadata(database_path: str | Path) -> tuple[dict[str, Any] | None, str | None]:
-    """Read latest pipeline-run metadata without creating a missing database."""
+    """Read run metadata without creating a missing database.
+
+    An absent SQLite file is a supported CSV-only deployment mode, not an error.
+    """
     path = Path(database_path).expanduser().resolve()
     if not path.is_file():
-        return None, f"SQLite database not found at {path}. Showing available CSV exports; rerun the ETL to recreate the database."
+        return None, None
     uri = f"file:{quote(path.as_posix(), safe='/:')}?mode=ro"
     try:
         with sqlite3.connect(uri, uri=True, timeout=3) as connection:
