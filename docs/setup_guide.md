@@ -300,8 +300,14 @@ Run the commands from the repository root after `uv sync`. `pytest.ini` configur
 - **Webhook delivery is pending:** verify provider, enablement, HTTPS URL, auth header, and private credential. Never print or share the credential. Replay only after verifying the destination.
 - **Unexpected currency totals:** inspect accepted currency codes and the policy in [data quality rules](data_quality_rules.md). Currency conversion is not implemented.
 
-## Optional Streamlit Community Cloud deployment
+## Streamlit Community Cloud deployment
 
-No public repository has been created, no app has been deployed, and no live URL has been verified. Deployment is optional and has not been tested. Proceed only after explicit approval to publish and only if the selected host supports Python 3.14.6 and the locked dependencies. Do not select another Python minor version. Confirm whether the host preserves SQLite and generated files; a read-only synthetic CSV demonstration is not durable business storage. Review the official [Community Cloud deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) for the current platform requirements before attempting deployment.
+A public repository has been created, an app has been deployed, and a live URL has been verified. 
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ecommerce-dataops-automation.streamlit.app)
+
+Confirm whether the host preserves SQLite and generated files; a read-only synthetic CSV demonstration is not durable business storage. 
+
+Review the official [Community Cloud deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) for the current platform requirements before attempting deployment.
 
 Do not deploy real business data without a separate security, privacy, retention, persistence, and access review.

@@ -249,7 +249,11 @@ These screenshots show the local Streamlit dashboard with the synthetic demonstr
 
 ## Deployment and limitations
 
-Deployment has not been performed and no live URL has been verified. Only deploy on a host that explicitly supports Python 3.14.6 and the locked dependencies; do not switch to a different Python minor version. Confirm storage behavior before relying on local SQLite or generated files. A hosted synthetic demonstration is not durable business storage.
+Deployment has been performed with verified live URL
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ecommerce-dataops-automation.streamlit.app)
+
+ Confirm storage behavior before relying on local SQLite or generated files. A hosted synthetic demonstration is not durable business storage.
 
 This is a local, single-user synthetic-data demonstration, not a production-ready service. It has no browser upload UI, persisted typed staging table, dedicated SQLite issue table, analytical SQL views, historical run selector, currency conversion, causal attribution modeling, authentication, durable hosting, or production-scale benchmark. External integrations, remote CI, publication, and deployment remain unverified. Do not use real business data without a separate security/privacy review.
 
