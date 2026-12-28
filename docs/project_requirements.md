@@ -1,6 +1,6 @@
 # E-Commerce DataOps & AI Automation Platform — Requirements
 
-**Status:** Core CSV-to-SQLite ETL, report exports, read-only Streamlit dashboard, native/ECharts visualizations, deterministic local workflows, versioned events, and optional webhook boundaries implemented. A synthetic demo is deployed at [Streamlit Community Cloud](https://ecommerce-dataops-automation.streamlit.app/). Manus/n8n configuration, remote CI, and full interactive verification of the hosted deployment remain unverified. Browser upload, typed staging, SQL analytical views, active-run pointer, and run-history UI remain deferred.
+**Status:** Core CSV-to-SQLite ETL, report exports, read-only Streamlit dashboard, native/ECharts visualizations, deterministic local workflows, versioned events, and optional webhook boundaries implemented. A synthetic demo is deployed at [Streamlit Community Cloud](https://ecommerce-dataops-automation.streamlit.app/). Captured synthetic Manus screenshots document the event-summary interface; account-specific Manus/n8n configuration and full interactive verification of the hosted deployment remain unverified. GitHub Actions runs the pinned checks remotely, with generated-output drift identified and corrected after commit `63afe33`. Browser upload, typed staging, SQL analytical views, active-run pointer, and run-history UI remain deferred.
 **Scope:** A small, single-user e-commerce data consolidation and reporting MVP
 **Data policy:** Project fixtures, tests, screenshots, and demonstrations use synthetic data only.
 
@@ -42,7 +42,7 @@ This is a product requirements document, not a claim that every listed requireme
 
 ### Automation requirements and status
 
-The platform also includes a provider-independent local automation layer. Implemented parts include versioned aggregate-only events, SQLite outbox/execution logging, deterministic report workflows, optional outbound HTTPS adapters, and manual event replay. Local operation does not require Manus, n8n, or an LLM. The external services are not configured or tested. No inbound API, recurring scheduler process, or automated source-data mutation is implemented. See [automation status](automation/overview.md).
+The platform also includes a provider-independent local automation layer. Implemented parts include versioned aggregate-only events, SQLite outbox/execution logging, deterministic report workflows, optional outbound HTTPS adapters, and manual event replay. Local operation does not require Manus, n8n, or an LLM. The repository includes captured synthetic Manus UI evidence, but account-specific external delivery remains unconfigured. No inbound API, recurring scheduler process, or automated source-data mutation is implemented. See [automation status](automation/overview.md).
 
 ### Input CSV contract
 

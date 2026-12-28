@@ -30,7 +30,7 @@ For Windows PowerShell, use `uv pip check --python .venv\Scripts\python.exe`. Te
 
 ## Verification on 2026-12-28
 
-After the CSV-fallback update on 2026-12-28, the final full local suite passed **94 tests** in 14.07 seconds under CPython 3.14.6. `compileall` completed without errors and `uv pip check` reported 39 installed packages compatible. The template suite also passed all four tests in a standalone folder without `.github`, with an explicit restoration warning. GitHub Actions still requires a remote workflow run; the portable template must match whenever the workflow is present.
+After the CSV-fallback update on 2026-12-28, the final full local suite passed **94 tests** in 14.07 seconds under CPython 3.14.6. `compileall` completed without errors and `uv pip check` reported 39 installed packages compatible. GitHub Actions then ran the screenshot commit `63afe33` and failed one dashboard assertion because tracked generated outputs changed advertising expenditure from the seeded `USD 172,003.82` to `USD 175,107.64`; the follow-up restores the reproducible exports. The portable template must match whenever the workflow is present.
 
 For the seeded data, Streamlit AppTest checks advertising expenditure (USD 172,003.82), all three marketing revenue figures, the ledger download, filter behavior and absence of the duplicate ECharts accessible-name warning. The corrupted inputs produced 2,006 accepted rows and 134 rejections out of 2,140 rows, with 142 findings. An independent SQLite join matched 230 distinct orders and 2,138,596 cents. A repeated CLI run produced identical CSV exports. The five local workflows each wrote JSON and Markdown; the pipeline outbox contained four events.
 

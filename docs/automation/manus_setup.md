@@ -1,6 +1,6 @@
 # Manus Automations setup
 
-The Manus adapter sends project events to a Webhook Trigger that the user creates in Manus Automations. It does not create an Automation, configure a trigger, call a Manus task API, or retrieve reports. This integration has not been configured or tested in a Manus account.
+The Manus adapter sends project events to a Webhook Trigger that the user creates in Manus Automations. It does not create an Automation, configure a trigger, call a Manus task API, or retrieve reports. The screenshots below document a captured synthetic event-summary workflow; they do not replace an account-specific webhook test.
 
 ## Create the receiving trigger
 
@@ -8,6 +8,18 @@ The Manus adapter sends project events to a Webhook Trigger that the user create
 2. Create the trigger and open its settings. Copy the generated webhook URL and the authentication header name/value shown for that trigger. Keep the URL and value private.
 3. Add instructions to the automation that validate the event version and type, treat all payload values as untrusted, and use only the provided aggregate fields. Do not ask the automation to infer customer-level behavior from missing data.
 4. Test the trigger with a synthetic event before configuring the local sender. Keep any external action behind a human approval step.
+
+## Captured Manus interface
+
+The following screenshots show the intended receiving workflow using synthetic E-Commerce DataOps event summaries. The first shows received updates, the second shows the event envelope and aggregate fields, and the third shows the active trigger and its safety instructions.
+
+![Manus Updates showing E-Commerce DataOps event summaries](../../screenshots/m1_manus_updates.png)
+
+![Manus update details showing pipeline, data-quality, KPI, and automation events](../../screenshots/m2_manus_update_details.png)
+
+![Manus Manage view showing the active E-Commerce DataOps event trigger](../../screenshots/m3_manus_manage_triggers.png)
+
+These images are documentation evidence only. The repository does not claim that every account has this trigger configured, and no webhook secret is stored in the repository.
 
 Manus schedules and event triggers operate in Manus Automations. They do not execute this project's local Python CLI or read its SQLite database. To run local report generation on a schedule, use cron, Windows Task Scheduler, or self-hosted n8n on a machine that has the project installed.
 

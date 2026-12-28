@@ -1,6 +1,6 @@
 # Automation layer: implementation status
 
-The local automation layer is implemented and runs without Manus, n8n, an LLM, or a paid service. It provides validated versioned events, a SQLite outbox/execution log, deterministic report workflows, optional outgoing HTTPS webhook adapters, and a one-shot CLI. External Manus/n8n configuration and remote CI execution remain unverified.
+The local automation layer is implemented and runs without Manus, n8n, an LLM, or a paid service. It provides validated versioned events, a SQLite outbox/execution log, deterministic report workflows, optional outgoing HTTPS webhook adapters, and a one-shot CLI. The repository includes captured synthetic Manus UI evidence, but account-specific webhook configuration remains user-owned. Remote CI has been exercised; the screenshot commit `63afe33` failed because tracked generated outputs drifted from the seeded dashboard assertion, and the follow-up restores the reproducible outputs.
 
 The installable package lives in `src/ecommerce_dataops/`; reusable automation is under `src/ecommerce_dataops/automation/`, with the optional AI boundary under `src/ecommerce_dataops/automation/ai/`. n8n JSON templates live in `integrations/n8n/`.
 
@@ -15,11 +15,11 @@ The installable package lives in `src/ecommerce_dataops/`; reusable automation i
 | Local workflows | Implemented | Daily BI, quality investigation, marketing performance, weekly executive report, and static diff review write JSON and Markdown. |
 | Deterministic insights | Implemented | Calculated facts stay separate from hypotheses. Current workflows do not make LLM calls or generate causal explanations. |
 | External LLM adapter | Boundary only | Requires explicit HTTPS endpoint, key, and injected transport; not wired to workflow execution and makes no implicit network call. |
-| Manus adapter | Implemented, unconfigured | Posts to a user-created Manus Automations Webhook Trigger. No Manus API task creation or configuration is performed. |
+| Manus adapter | Implemented, user-configured | Posts to a user-created Manus Automations Webhook Trigger. Captured UI screenshots document received synthetic event summaries; no Manus API task creation or configuration is performed by the repository. |
 | n8n adapter/templates | Implemented/prepared, untested | Posts to a user-created n8n Webhook. JSON templates are inactive and must be imported/configured/tested by the user. |
 | Recurring scheduling | External | One-shot Python adapter is provided. Use cron/Task Scheduler or a separately configured Manus/n8n schedule. No long-running scheduler is included. |
 | Inbound API | Not implemented | No FastAPI server is needed for the current scope. |
-| GitHub Actions | Authored, remotely unverified | Test workflow is local project content; no connected repository or successful remote run exists. |
+| GitHub Actions | Executed remotely | Run `52397739549` for commit `63afe33` failed in the test step because generated outputs changed the expected advertising expenditure; the follow-up restores the last passing seeded exports before adding documentation. |
 
 ## Data flow
 

@@ -17,10 +17,8 @@ source_row_number,product_id,product_name,category,unit_cost,is_active
 16,P-0016,Lightweight jacket,Apparel,51.79,True
 17,P-0017,Weekend joggers,Apparel,23.57,True
 18,P-0018,Ribbed beanie,Apparel,17.49,False
-19,P-0019,Classic polo,Apparel,29.18,True
 20,P-0020,Packable raincoat,Apparel,59.85,True
 21,P-0021,Ceramic mug,Home,5.92,True
-22,P-0022,Linen cushion cover,Home,15.54,True
 23,P-0023,Cotton throw,Home,62.62,True
 24,P-0024,Glass storage set,Home,44.34,True
 25,P-0025,Desk organizer,Home,25.35,True
@@ -38,7 +36,6 @@ source_row_number,product_id,product_name,category,unit_cost,is_active
 37,P-0037,Body lotion,Beauty,7.39,True
 38,P-0038,Gentle toner,Beauty,25.65,True
 39,P-0039,Lip balm trio,Beauty,3.93,True
-40,P-0040,Travel skincare kit,Beauty,38.47,True
 41,P-0041,USB-C cable,Electronics,5.41,True
 42,P-0042,Wireless mouse,Electronics,18.32,True
 43,P-0043,Bluetooth speaker,Electronics,35.89,True
@@ -58,4 +55,3 @@ source_row_number,product_id,product_name,category,unit_cost,is_active
 57,P-0057,Compact first-aid kit,Outdoor,9.92,True
 58,P-0058,Packable day bag,Outdoor,12.64,True
 59,P-0059,Outdoor seat pad,Outdoor,8.68,True
-60,P-0060,Travel cutlery set,Outdoor,13.02,True

@@ -16,7 +16,7 @@ flowchart LR
 
 This project uses synthetic sales, customer, product, and marketing CSVs to demonstrate traceable data validation, accepted/rejected record handling, SQLite storage, reconciled KPIs, an interactive dashboard, and deterministic reporting workflows.
 
-> **Scope:** The pipeline, dashboard, local automation workflows, event validation/outbox, and test suite are implemented. The public repository and Streamlit Community Cloud demo are available at [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). Manus and n8n remain optional templates that have not been configured or tested in those services. The GitHub Actions workflow is authored but has not run remotely. No client outcomes or production-readiness claims are made.
+> **Scope:** The pipeline, dashboard, local automation workflows, event validation/outbox, and test suite are implemented. The public repository and Streamlit Community Cloud demo are available at [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). Manus and n8n remain optional integrations; this repository includes screenshots documenting the Manus event-summary interface, while the webhook adapter remains user-configured. GitHub Actions has been executed remotely; the latest screenshot-only commit exposed generated-output drift and failed one dashboard assertion, corrected in the follow-up commit. No client outcomes or production-readiness claims are made.
 
 ## Business problem and objectives
 
@@ -29,7 +29,7 @@ The implemented solution demonstrates:
 - **SQL and data modeling:** run-scoped SQLite tables, relational constraints, integer minor-unit storage for money, and repeatable publication.
 - **Analytics and BI:** documented KPI definitions, exact-cent reconciliation, a read-only five-section Streamlit dashboard, filters, and downloads.
 - **DataOps automation:** versioned JSON events, a SQLite outbox/execution log, deterministic report workflows, optional HTTPS webhooks, bounded retries, and event-ID idempotency.
-- **Testing and CI:** Pytest coverage using synthetic fixtures and local mocks; a GitHub Actions workflow is included but has not been run remotely.
+- **Testing and CI:** Pytest coverage using synthetic fixtures and local mocks; GitHub Actions runs the same Python 3.14.6 and uv checks remotely.
 
 The core `run_pipeline()` function is independent of Manus, n8n, and external LLM services. `scripts/run_pipeline.py` adds best-effort lifecycle journaling by default and supports `--no-automation-events`.
 
@@ -229,7 +229,7 @@ uv run --python 3.14.6 python -m compileall -q .
 uv pip check --python .venv/bin/python
 ```
 
-On Windows PowerShell, use `uv pip check --python .venv\Scripts\python.exe`. The tests use synthetic records and local mocked webhooks only. See [`tests/README.md`](tests/README.md) for coverage and observed results. `.github/workflows/tests.yml` also installs Python 3.14.6 with uv; it has not run on a connected repository.
+On Windows PowerShell, use `uv pip check --python .venv\Scripts\python.exe`. The tests use synthetic records and local mocked webhooks only. See [`tests/README.md`](tests/README.md) for coverage and observed results. `.github/workflows/tests.yml` installs Python 3.14.6 with uv and runs the same checks on GitHub. Keep generated compatibility exports aligned with the seeded fixtures; otherwise dashboard regression assertions can fail even when the source code is unchanged.
 
 ## Screenshots
 
@@ -246,6 +246,16 @@ These screenshots show the local Streamlit dashboard with the synthetic demonstr
 | Data Quality: Detected Issues | <img src="screenshots/07_Data_quality_2.png" alt="Data Quality 2" width="800"> |
 | Data Export | <img src="screenshots/08_Data_export.png" alt="Data Export" width="800"> |
 
+### Manus automation evidence
+
+These screenshots document the Manus-side event-summary workflow for synthetic E-Commerce DataOps events. They show received updates, the details of individual event envelopes, and the active trigger instruction. They are evidence of the captured interface only; the local Python adapter remains disabled by default and requires a user-created, authenticated Webhook Trigger before delivery is enabled.
+
+| Manus workflow view | Screenshot |
+|---|---|
+| Updates received | <img src="screenshots/m1_manus_updates.png" alt="Manus Updates showing E-Commerce DataOps event summaries" width="800"> |
+| Update details and event envelope | <img src="screenshots/m2_manus_update_details.png" alt="Manus event details showing pipeline, data quality, KPI, and automation events" width="500"> |
+| Manage trigger and safety instruction | <img src="screenshots/m3_manus_manage_triggers.png" alt="Manus Manage view showing the active E-Commerce DataOps event trigger" width="500"> |
+
 
 ## Deployment and limitations
 
@@ -255,7 +265,7 @@ The public Streamlit Community Cloud demo is available at:
 
 The hosted app uses the committed synthetic CSV reports in `outputs/`. The local SQLite database is intentionally not committed; when it is absent, the sidebar explains that CSV reports are being used. The dashboard does not run ETL or persist writes in the hosted environment, and Community Cloud storage is not durable business storage. See the [deployment guide](docs/setup_guide.md) and [Streamlit Community Cloud documentation](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
 
-This is a public, single-user synthetic-data demonstration, not a production-ready service. It has no browser upload UI, persisted typed staging table, dedicated SQLite issue table, analytical SQL views, historical run selector, currency conversion, causal attribution modeling, authentication, durable hosting, or production-scale benchmark. External integrations and remote CI remain unverified. Do not use real business data without a separate security/privacy review.
+This is a public, single-user synthetic-data demonstration, not a production-ready service. It has no browser upload UI, persisted typed staging table, dedicated SQLite issue table, analytical SQL views, historical run selector, currency conversion, causal attribution modeling, authentication, durable hosting, or production-scale benchmark. Manus webhook delivery and n8n integration require separate user configuration and verification. Do not use real business data without a separate security/privacy review.
 
 The repository includes an MIT License. Review the copyright attribution before publication; see [`LICENSE`](LICENSE).
 

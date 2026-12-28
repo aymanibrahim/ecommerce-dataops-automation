@@ -10,7 +10,7 @@ The project is a local, single-user batch ETL pipeline, read-only Streamlit dash
 
 The installable source package is `src/ecommerce_dataops/`. Automation is consolidated under `src/ecommerce_dataops/automation/`, the optional AI boundary is in its `ai/` subpackage, and n8n templates are under `integrations/n8n/`. The project is synchronized and run with uv using Python 3.14.6.
 
-The core `run_pipeline()` function remains independent of automation providers. The `scripts/run_pipeline.py` CLI adds an optional, best-effort lifecycle-event bridge. Local delivery is the default. Optional Manus and n8n webhook adapters are implemented but not configured or tested in those services. No inbound API service is implemented. GitHub Actions is authored but has not run remotely.
+The core `run_pipeline()` function remains independent of automation providers. The `scripts/run_pipeline.py` CLI adds an optional, best-effort lifecycle-event bridge. Local delivery is the default. Optional Manus and n8n webhook adapters are implemented but require account-specific configuration; captured synthetic Manus UI evidence is documented separately. No inbound API service is implemented. GitHub Actions runs the pinned checks remotely; commit `63afe33` exposed tracked-output drift and failed one dashboard assertion before the reproducible exports were restored.
 
 ## Implemented architecture
 

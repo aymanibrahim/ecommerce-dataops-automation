@@ -276,7 +276,7 @@ uv run --python 3.14.6 python scripts/run_automation.py --replay-pending
 
 Local use requires no external service. To prepare a webhook, copy `.env.example` to `.env`, fill in a user-created HTTPS endpoint and authentication value, and export the values to the process environment. The application does not automatically load `.env`; keep the file private and never commit it.
 
-Set `AUTOMATION_PROVIDER=manus` or `n8n`, set `WEBHOOK_ENABLED=true`, then configure the URL, authentication header/value, and bounded timeout/retry settings. See [Manus setup](automation/manus_setup.md), [n8n setup](automation/n8n_setup.md), [events](automation/events.md), and [security](automation/security.md). Neither external provider has been configured or tested in this project. Templates are under `integrations/n8n/` and remain inactive.
+Set `AUTOMATION_PROVIDER=manus` or `n8n`, set `WEBHOOK_ENABLED=true`, then configure the URL, authentication header/value, and bounded timeout/retry settings. See [Manus setup](automation/manus_setup.md), [n8n setup](automation/n8n_setup.md), [events](automation/events.md), and [security](automation/security.md). The repository includes captured synthetic Manus UI evidence, but each external provider still requires account-specific configuration and verification. Templates are under `integrations/n8n/` and remain inactive.
 
 ## Tests and development checks
 
@@ -286,7 +286,7 @@ uv run --python 3.14.6 python -m compileall -q .
 uv pip check --python .venv/bin/python
 ```
 
-Run the commands from the repository root after `uv sync`. `pytest.ini` configures discovery and imports from `src/`. Dashboard AppTests require Streamlit, which is included in the locked project dependencies. See [`tests/README.md`](../tests/README.md) for coverage and the latest observed results. The GitHub Actions workflow uses the same pinned interpreter and uv lock; it has not run remotely.
+Run the commands from the repository root after `uv sync`. `pytest.ini` configures discovery and imports from `src/`. Dashboard AppTests require Streamlit, which is included in the locked project dependencies. See [`tests/README.md`](../tests/README.md) for coverage and the latest observed results. The GitHub Actions workflow uses the same pinned interpreter and uv lock and runs these checks remotely; generated compatibility exports must remain aligned with the seeded fixtures.
 
 ## Troubleshooting
 

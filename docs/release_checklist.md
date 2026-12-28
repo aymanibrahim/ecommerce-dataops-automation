@@ -2,9 +2,9 @@
 
 ## Current release state
 
-The public GitHub repository is [aymanibrahim/ecommerce-dataops-automation](https://github.com/aymanibrahim/ecommerce-dataops-automation). The public Streamlit Community Cloud demo is [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). This update was committed locally on a clone of the existing `main` branch; creating another repository is unnecessary. The commit has not been pushed to GitHub.
+The public GitHub repository is [aymanibrahim/ecommerce-dataops-automation](https://github.com/aymanibrahim/ecommerce-dataops-automation). The public Streamlit Community Cloud demo is [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). The screenshot commit `63afe33` is already on the existing `main` branch. This follow-up is prepared locally on that same clone; creating another repository is unnecessary.
 
-The project uses synthetic data only and pins local development to uv-managed Python 3.14.6. Community Cloud selects Python 3.14; the exact hosted patch version has not been independently verified. The GitHub Actions workflow is present but has not been confirmed as having completed a remote run.
+The project uses synthetic data only and pins local development to uv-managed Python 3.14.6. Community Cloud selects Python 3.14; the exact hosted patch version has not been independently verified. GitHub Actions has completed a remote run: the screenshot commit `63afe33` failed in the test step because tracked generated outputs changed the expected advertising expenditure; the follow-up restores the seeded exports before creating the Manus automation documentation commit.
 
 ## Verified local quality gates
 
@@ -35,4 +35,4 @@ The public app URL responds to a basic page request. The deployment uses the pub
 - [ ] Check Community Cloud build logs for the exact hosted Python patch version if strict 3.14.6 patch-level compliance is required.
 - [ ] Never deploy real customer or business data without a separate privacy, access, retention, and persistence review.
 
-The project is a synthetic portfolio demonstration, not a production-ready service. Manus/n8n integrations, remote CI, hosted interaction after this change, and durable storage remain outside the checks above.
+The project is a synthetic portfolio demonstration, not a production-ready service. Account-specific Manus/n8n delivery, hosted interaction after the follow-up change, and durable storage remain outside the checks above. The repository now includes captured synthetic Manus screenshots as documentation evidence.

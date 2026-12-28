@@ -4,7 +4,7 @@
 
 This is a single-user portfolio implementation built with synthetic data. It has a batch ETL pipeline, read-only dashboard, deterministic report workflows, a versioned event envelope, SQLite execution/outbox logging, and optional outgoing webhook adapters. A public Streamlit Community Cloud demo is deployed, but the project has not been validated with real SME exports, production volumes, concurrent users, production security requirements, or durable hosted storage.
 
-The public repository is [ecommerce-dataops-automation](https://github.com/aymanibrahim/ecommerce-dataops-automation) and the demo is [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). The GitHub Actions workflow is authored but has not run on GitHub. Manus and n8n adapters and example workflow files have not been configured or executed in those services. No claim of production readiness is made.
+The public repository is [ecommerce-dataops-automation](https://github.com/aymanibrahim/ecommerce-dataops-automation) and the demo is [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). GitHub Actions has run on GitHub; commit `63afe33` failed because tracked generated outputs drifted from the seeded dashboard assertion, and the follow-up restores the reproducible exports. Manus and n8n adapters and destination actions still require account-specific configuration or execution. Captured synthetic Manus screenshots document the UI evidence but do not prove a reusable integration for every account. No claim of production readiness is made.
 
 ## Data ingestion and storage boundaries
 
@@ -56,7 +56,7 @@ Fixtures use synthetic IDs and contain no real customer records. IDs in a real s
 
 The synthetic demo is deployed at [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). SQLite databases are ignored and are not included in the hosted deployment. When the file is absent, the dashboard shows an informational note and reads the committed CSV reports; that fallback is functional but is not durable business storage. The app's interactive hosted behavior and exact Cloud Python patch should be checked in Community Cloud before relying on deployment-specific details.
 
-The local Pytest suite and compile/dependency checks are the supported verification path. The authored GitHub Actions workflow must still be executed on a connected repository before any remote CI result can be claimed. Manus/n8n test imports, webhook authentication, recipient behavior, and schedule timezones remain to be verified by the user in those services.
+The local Pytest suite and compile/dependency checks are the supported verification path, and the same checks are also defined in GitHub Actions. Manus/n8n test imports, webhook authentication, recipient behavior, and schedule timezones remain to be verified by the user in those services.
 
 ## Prioritized next work
 
@@ -65,7 +65,7 @@ The local Pytest suite and compile/dependency checks are the supported verificat
 3. Add typed staging or a persisted issue ledger only if audit needs justify schema growth.
 4. Define business-approved critical issue thresholds and event routing before emitting critical alerts or blocking downstream reports.
 5. Import and test the n8n workflows; configure and test a Manus Webhook Trigger only after the user selects an account and destination.
-6. Run GitHub Actions on an approved repository and verify a clean installation there.
+6. Keep the seeded compatibility exports synchronized with the fixtures and verify a clean GitHub Actions run after source or generated-output changes.
 7. Re-test representative SME export sizes, dashboard response time, backup/restore, and access controls before considering business deployment.
 8. Add currency configuration/conversion only with an approved source, timestamp policy, rounding rule, and audit trail.
 
