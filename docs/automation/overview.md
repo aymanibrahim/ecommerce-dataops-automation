@@ -15,7 +15,7 @@ The installable package lives in `src/ecommerce_dataops/`; reusable automation i
 | Local workflows | Implemented | Daily BI, quality investigation, marketing performance, weekly executive report, and static diff review write JSON and Markdown. |
 | Deterministic insights | Implemented | Calculated facts stay separate from hypotheses. Current workflows do not make LLM calls or generate causal explanations. |
 | External LLM adapter | Boundary only | Requires explicit HTTPS endpoint, key, and injected transport; not wired to workflow execution and makes no implicit network call. |
-| Manus adapter | Implemented, user-configured | Posts to a user-created Manus Automations Webhook Trigger. Captured UI screenshots document received synthetic event summaries; no Manus API task creation or configuration is performed by the repository. |
+| Manus adapter | Implemented, user-configured | Posts to one user-created Manus Automations Webhook Trigger that can branch on the documented event type. The canonical read-only instruction is in [Manus setup](manus_setup.md) and [prompt templates](manus_prompts.md). Captured UI screenshots document received synthetic event summaries; no Manus API task creation or configuration is performed by the repository. |
 | n8n adapter/templates | Implemented/prepared, untested | Posts to a user-created n8n Webhook. JSON templates are inactive and must be imported/configured/tested by the user. |
 | Recurring scheduling | External | One-shot Python adapter is provided. Use cron/Task Scheduler or a separately configured Manus/n8n schedule. No long-running scheduler is included. |
 | Inbound API | Not implemented | No FastAPI server is needed for the current scope. |

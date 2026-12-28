@@ -217,7 +217,7 @@ The workflows use deterministic calculations and templates. They do not infer ca
 
 Outgoing webhooks are disabled unless `WEBHOOK_ENABLED=true` and a provider is explicitly selected. Events contain aggregate counts/metrics and safe relative paths, not raw records or customer fields. HTTPS, configured authentication, bounded retries, and receiver-side event-ID deduplication are required. No inbound API is implemented. The optional AI adapter is inert unless a caller explicitly provides an HTTPS endpoint, key, and injected transport; workflow reports do not call it.
 
-See [automation status](docs/automation/overview.md), [event contract](docs/automation/events.md), [local automation](docs/automation/local_automation.md), [Manus setup](docs/automation/manus_setup.md), [n8n setup](docs/automation/n8n_setup.md), and [security notes](docs/automation/security.md).
+See [automation status](docs/automation/overview.md), [event contract](docs/automation/events.md), [local automation](docs/automation/local_automation.md), [Manus setup](docs/automation/manus_setup.md), [Manus prompt templates](docs/automation/manus_prompts.md), [n8n setup](docs/automation/n8n_setup.md), and [security notes](docs/automation/security.md).
 
 ## Tests and local CI
 
