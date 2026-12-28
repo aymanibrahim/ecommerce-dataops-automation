@@ -1,0 +1,1 @@
+"""Automation delivery provider adapters."""

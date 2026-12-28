@@ -1,0 +1,64 @@
+name: Python 3.14.6 tests
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      AUTOMATION_PROVIDER: local
+      AI_PROVIDER: deterministic
+      WEBHOOK_ENABLED: "false"
+      PYTHONPATH: src:.
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+
+      - name: Install Python 3.14.6
+        run: uv python install 3.14.6
+
+      - name: Synchronize locked environment
+        run: uv sync --python 3.14.6 --locked --group dev
+
+      - name: Verify exact interpreter
+        run: uv run --python 3.14.6 python -c "import sys; assert sys.version_info[:3] == (3, 14, 6), sys.version"
+
+      - name: Check installed dependencies
+        run: uv pip check --python .venv/bin/python
+
+      - name: Compile application and tests
+        run: uv run --python 3.14.6 python -m compileall -q .
+
+      - name: Validate synthetic CSV schemas
+        run: |
+          uv run --python 3.14.6 python - <<'PY'
+          from pathlib import Path
+          from ecommerce_dataops.data_loader import load_csv_files
+          from ecommerce_dataops.schema_validator import validate_schemas
+
+          for fixture in (Path("data/synthetic/clean_reference"), Path("data/synthetic/corrupted_demo")):
+              datasets, _ = load_csv_files(fixture)
+              validate_schemas(datasets)
+              print(f"Validated {fixture}: " + ", ".join(f"{name}={len(frame)}" for name, frame in datasets.items()))
+          PY
+
+      - name: Run tests
+        run: uv run --python 3.14.6 python -m pytest -q

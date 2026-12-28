@@ -1,0 +1,147 @@
+record_type,dataset,source_rows,accepted_rows,rejected_rows,warning_count,error_count,issue_count,quality_score_pct,issue_id,source_row_number,record_key,field,rule_code,severity,disposition,raw_value,message
+dataset_summary,sales,1500.0,1373.0,127.0,0.0,128.0,128.0,91.53,,,,,,,,,
+dataset_summary,customers,400.0,400.0,0.0,6.0,0.0,6.0,100.0,,,,,,,,,
+dataset_summary,products,60.0,56.0,4.0,1.0,4.0,5.0,93.33,,,,,,,,,
+dataset_summary,marketing,180.0,177.0,3.0,0.0,3.0,3.0,98.33,,,,,,,,,
+issue_detail,customers,,,,,,,,DQ-000001,1.0,C-00001,city,CITY_NAME_INCONSISTENT,warning,warn,new york,City value is a known alias or casing variant of 'New York'; preserve source text until a crosswalk is approved.
+issue_detail,customers,,,,,,,,DQ-000002,2.0,C-00002,city,CITY_NAME_INCONSISTENT,warning,warn,NYC,City value is a known alias or casing variant of 'New York'; preserve source text until a crosswalk is approved.
+issue_detail,customers,,,,,,,,DQ-000003,3.0,C-00003,city,CITY_NAME_INCONSISTENT,warning,warn,LONDON,City value is a known alias or casing variant of 'London'; preserve source text until a crosswalk is approved.
+issue_detail,customers,,,,,,,,DQ-000004,4.0,C-00004,city,CITY_NAME_INCONSISTENT,warning,warn,London City,City value is a known alias or casing variant of 'London'; preserve source text until a crosswalk is approved.
+issue_detail,customers,,,,,,,,DQ-000005,5.0,C-00005,city,CITY_NAME_INCONSISTENT,warning,warn,toronto,City value is a known alias or casing variant of 'Toronto'; preserve source text until a crosswalk is approved.
+issue_detail,customers,,,,,,,,DQ-000006,6.0,C-00006,city,CITY_NAME_INCONSISTENT,warning,warn,"Toronto, ON",City value is a known alias or casing variant of 'Toronto'; preserve source text until a crosswalk is approved.
+issue_detail,marketing,,,,,,,,DQ-000007,122.0,CMP-009|2026-01-03,spend_amount,VALUE_INVALID_MONEY,error,reject_row,-652.49,'spend_amount' must be a nonnegative decimal amount with at most two fractional digits.
+issue_detail,marketing,,,,,,,,DQ-000008,135.0,CMP-009|2026-06-21,spend_amount,VALUE_INVALID_MONEY,error,reject_row,-1248.37,'spend_amount' must be a nonnegative decimal amount with at most two fractional digits.
+issue_detail,marketing,,,,,,,,DQ-000009,173.0,CMP-012|2026-04-20,spend_amount,VALUE_INVALID_MONEY,error,reject_row,-1202.96,'spend_amount' must be a nonnegative decimal amount with at most two fractional digits.
+issue_detail,products,,,,,,,,DQ-000010,11.0,P-0011,category,CATEGORY_INCONSISTENT,warning,normalize,apparel,Category spelling differs from canonical 'Apparel'; normalize case and whitespace.
+issue_detail,products,,,,,,,,DQ-000011,19.0,P-0019,category,VALUE_REQUIRED,error,reject_row,,Required field 'category' is blank.
+issue_detail,products,,,,,,,,DQ-000012,22.0,P-0022,category,VALUE_REQUIRED,error,reject_row,,Required field 'category' is blank.
+issue_detail,products,,,,,,,,DQ-000013,40.0,P-0040,category,VALUE_REQUIRED,error,reject_row,,Required field 'category' is blank.
+issue_detail,products,,,,,,,,DQ-000014,60.0,P-0060,category,VALUE_REQUIRED,error,reject_row,,Required field 'category' is blank.
+issue_detail,sales,,,,,,,,DQ-000015,1.0,OL-0000001,order_id,ORDER_ATTRIBUTE_CONFLICT,error,reject_order_group,ORD-000001,"Order ID 'ORD-000001' has conflicting date, customer, currency, or status across lines; reject the entire order group."
+issue_detail,sales,,,,,,,,DQ-000016,2.0,OL-0000002,order_id,ORDER_ATTRIBUTE_CONFLICT,error,reject_order_group,ORD-000001,"Order ID 'ORD-000001' has conflicting date, customer, currency, or status across lines; reject the entire order group."
+issue_detail,sales,,,,,,,,DQ-000017,21.0,OL-0000021,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000018,48.0,OL-0000048,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000019,59.0,OL-0000059,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000020,75.0,OL-0000075,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000021,76.0,OL-0000076,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000022,81.0,OL-0000081,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000023,98.0,OL-0000098,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000024,102.0,OL-0000102,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000025,115.0,OL-0000115,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000026,144.0,OL-0000144,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000027,159.0,OL-0000159,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000028,164.0,OL-0000164,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000029,166.0,OL-0000166,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000030,170.0,OL-0000170,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000031,179.0,OL-0000179,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000032,182.0,OL-0000182,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000033,200.0,OL-0000200,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000034,210.0,OL-0000210,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000035,232.0,OL-0000232,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000036,240.0,OL-0000240,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000037,254.0,OL-0000254,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000038,256.0,OL-0000256,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000039,258.0,OL-0000258,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000040,259.0,OL-0000259,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000041,261.0,OL-0000261,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000042,270.0,OL-0000270,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000043,336.0,OL-0000336,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000044,355.0,OL-0000355,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000045,361.0,OL-0000361,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000046,375.0,OL-0000375,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000047,405.0,OL-0000405,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000048,419.0,OL-0000419,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000049,433.0,OL-0000433,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000050,444.0,OL-0000444,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000051,469.0,OL-0000469,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000052,501.0,OL-0000501,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000053,507.0,OL-0000507,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000054,519.0,OL-0000519,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000055,530.0,OL-0000530,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000056,532.0,OL-0000532,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000057,544.0,OL-0000544,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000058,554.0,OL-0000554,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000059,563.0,OL-0000563,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000060,609.0,OL-0000609,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000061,614.0,OL-0000614,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000062,623.0,OL-0000623,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000063,630.0,OL-0000630,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000064,634.0,OL-0000634,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000065,635.0,OL-0000635,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000066,644.0,OL-0000644,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000067,657.0,OL-0000657,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000068,660.0,OL-0000660,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000069,662.0,OL-0000662,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000070,671.0,OL-0000671,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000071,694.0,OL-0000694,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000072,695.0,OL-0000695,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000073,744.0,OL-0000744,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000074,745.0,OL-0000745,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000075,764.0,OL-0000764,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000076,771.0,OL-0000771,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000077,774.0,OL-0000774,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000078,804.0,OL-0000804,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000079,810.0,OL-0000810,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000080,827.0,OL-0000827,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000081,845.0,OL-0000845,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000082,867.0,OL-0000867,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000083,870.0,OL-0000870,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000084,884.0,OL-0000884,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000085,885.0,OL-0000885,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000086,919.0,OL-0000919,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000087,933.0,OL-0000933,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000088,946.0,OL-0000946,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000089,960.0,OL-0000960,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000090,985.0,OL-0000985,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000091,1005.0,OL-0001005,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000092,1007.0,OL-0001007,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000093,1015.0,OL-0001015,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000094,1018.0,OL-0001018,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000095,1028.0,OL-0001028,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000096,1038.0,OL-0001038,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000097,1047.0,OL-0001047,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000098,1110.0,OL-0001110,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000099,1112.0,OL-0001112,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000100,1121.0,OL-0001121,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000101,1137.0,OL-0001137,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000102,1166.0,OL-0001166,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000103,1179.0,OL-0001179,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000104,1184.0,OL-0001184,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000105,1208.0,OL-0001208,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000106,1214.0,OL-0001214,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000107,1217.0,OL-0001217,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000108,1243.0,OL-0001243,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000109,1260.0,OL-0001260,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000110,1266.0,OL-0001266,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000111,1278.0,OL-0001278,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000112,1297.0,OL-0001297,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000113,1307.0,OL-0001307,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000114,1328.0,OL-0001328,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000115,1333.0,OL-0001333,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000116,1352.0,OL-0001352,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000117,1361.0,OL-0001361,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000118,1375.0,OL-0001375,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000119,1380.0,OL-0001380,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0022,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000120,1382.0,OL-0001382,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000121,1385.0,OL-0001385,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000122,1403.0,OL-0001403,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000123,1404.0,OL-0001404,order_date,VALUE_REQUIRED,error,reject_row,,Required field 'order_date' is blank.
+issue_detail,sales,,,,,,,,DQ-000124,1408.0,OL-0001408,customer_id,VALUE_REQUIRED,error,reject_row,,Required field 'customer_id' is blank.
+issue_detail,sales,,,,,,,,DQ-000125,1416.0,OL-0001416,product_id,FK_PRODUCT_MISSING,error,reject_row,P-UNKNOWN-002,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000126,1428.0,OL-0001428,product_id,FK_PRODUCT_MISSING,error,reject_row,P-UNKNOWN-001,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000127,1429.0,OL-0001429,quantity,VALUE_QUANTITY_NONPOSITIVE,error,reject_row,-2,Sales quantity must be a positive integer.
+issue_detail,sales,,,,,,,,DQ-000128,1431.0,OL-0001431,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000129,1434.0,OL-0001434,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000130,1436.0,OL-0001436,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0040,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000131,1437.0,OL-0001437,customer_id,FK_CUSTOMER_MISSING,error,reject_row,C-UNKNOWN-001,Customer identifier does not resolve to an accepted customer in this run.
+issue_detail,sales,,,,,,,,DQ-000132,1444.0,OL-0001444,quantity,VALUE_QUANTITY_NONPOSITIVE,error,reject_row,-2,Sales quantity must be a positive integer.
+issue_detail,sales,,,,,,,,DQ-000133,1445.0,OL-0001445,order_date,VALUE_REQUIRED,error,reject_row,,Required field 'order_date' is blank.
+issue_detail,sales,,,,,,,,DQ-000134,1449.0,OL-0001449,customer_id,VALUE_REQUIRED,error,reject_row,,Required field 'customer_id' is blank.
+issue_detail,sales,,,,,,,,DQ-000135,1457.0,OL-0001457,customer_id,FK_CUSTOMER_MISSING,error,reject_row,C-UNKNOWN-002,Customer identifier does not resolve to an accepted customer in this run.
+issue_detail,sales,,,,,,,,DQ-000136,1463.0,OL-0001463,customer_id,VALUE_REQUIRED,error,reject_row,,Required field 'customer_id' is blank.
+issue_detail,sales,,,,,,,,DQ-000137,1470.0,OL-0001470,quantity,VALUE_QUANTITY_NONPOSITIVE,error,reject_row,-2,Sales quantity must be a positive integer.
+issue_detail,sales,,,,,,,,DQ-000138,1475.0,OL-0001475,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000139,1476.0,OL-0001476,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0060,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000140,1496.0,OL-0001496,order_date,VALUE_REQUIRED,error,reject_row,,Required field 'order_date' is blank.
+issue_detail,sales,,,,,,,,DQ-000141,1500.0,OL-0001500,product_id,FK_PRODUCT_MISSING,error,reject_row,P-0019,Product identifier does not resolve to an accepted product in this run.
+issue_detail,sales,,,,,,,,DQ-000142,1500.0,OL-0001500,order_id,ORDER_ATTRIBUTE_CONFLICT,error,reject_order_group,ORD-000001,"Order ID 'ORD-000001' has conflicting date, customer, currency, or status across lines; reject the entire order group."

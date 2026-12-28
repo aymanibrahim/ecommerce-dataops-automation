@@ -1,0 +1,672 @@
+{
+  "benchmark": "synthetic_local_pipeline",
+  "fixture": "corrupted_demo",
+  "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+  "python_version": "3.14.6",
+  "runs": [
+    {
+      "accepted_rows": {
+        "customers": 400,
+        "marketing": 177,
+        "products": 56,
+        "sales": 1373
+      },
+      "database_counts": {
+        "analytics_results": 2105,
+        "clean_customers": 400,
+        "clean_marketing": 177,
+        "clean_products": 56,
+        "clean_sales": 1373,
+        "raw_records": 2140,
+        "rejected_records": 134,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 1.3671248210011981,
+      "input_bytes_total": 258140,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 20851,
+          "rows": 400
+        },
+        "marketing.csv": {
+          "bytes": 34259,
+          "rows": 180
+        },
+        "products.csv": {
+          "bytes": 3318,
+          "rows": 60
+        },
+        "sales.csv": {
+          "bytes": 199712,
+          "rows": 1500
+        }
+      },
+      "issue_count": 142,
+      "reconciliation_cents": {
+        "completed_orders": 699,
+        "discounts": 234254,
+        "estimated_cogs": 3497545,
+        "estimated_gross_profit": 3200542,
+        "gross_sales": 6932341,
+        "marketing_attributed_revenue": 2576692,
+        "marketing_spend": 17200382,
+        "marketing_unverified_revenue": 438096,
+        "marketing_verified_revenue": 2138596,
+        "net_sales": 6698087,
+        "shipping_charged": 152915,
+        "tax_collected": 347294,
+        "units_sold": 1749
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 3,
+        "products": 4,
+        "sales": 127
+      },
+      "repeat": 1,
+      "run_id": "run_5373e15a527234cf3d29",
+      "scale": 1,
+      "source_rows": {
+        "customers": 400,
+        "marketing": 180,
+        "products": 60,
+        "sales": 1500
+      },
+      "status": "published_with_rejections",
+      "warning_count": 7
+    },
+    {
+      "accepted_rows": {
+        "customers": 400,
+        "marketing": 177,
+        "products": 56,
+        "sales": 1373
+      },
+      "database_counts": {
+        "analytics_results": 2105,
+        "clean_customers": 400,
+        "clean_marketing": 177,
+        "clean_products": 56,
+        "clean_sales": 1373,
+        "raw_records": 2140,
+        "rejected_records": 134,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 1.3475620229983178,
+      "input_bytes_total": 258140,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 20851,
+          "rows": 400
+        },
+        "marketing.csv": {
+          "bytes": 34259,
+          "rows": 180
+        },
+        "products.csv": {
+          "bytes": 3318,
+          "rows": 60
+        },
+        "sales.csv": {
+          "bytes": 199712,
+          "rows": 1500
+        }
+      },
+      "issue_count": 142,
+      "reconciliation_cents": {
+        "completed_orders": 699,
+        "discounts": 234254,
+        "estimated_cogs": 3497545,
+        "estimated_gross_profit": 3200542,
+        "gross_sales": 6932341,
+        "marketing_attributed_revenue": 2576692,
+        "marketing_spend": 17200382,
+        "marketing_unverified_revenue": 438096,
+        "marketing_verified_revenue": 2138596,
+        "net_sales": 6698087,
+        "shipping_charged": 152915,
+        "tax_collected": 347294,
+        "units_sold": 1749
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 3,
+        "products": 4,
+        "sales": 127
+      },
+      "repeat": 2,
+      "run_id": "run_5373e15a527234cf3d29",
+      "scale": 1,
+      "source_rows": {
+        "customers": 400,
+        "marketing": 180,
+        "products": 60,
+        "sales": 1500
+      },
+      "status": "published_with_rejections",
+      "warning_count": 7
+    },
+    {
+      "accepted_rows": {
+        "customers": 400,
+        "marketing": 177,
+        "products": 56,
+        "sales": 1373
+      },
+      "database_counts": {
+        "analytics_results": 2105,
+        "clean_customers": 400,
+        "clean_marketing": 177,
+        "clean_products": 56,
+        "clean_sales": 1373,
+        "raw_records": 2140,
+        "rejected_records": 134,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 1.3981125110003632,
+      "input_bytes_total": 258140,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 20851,
+          "rows": 400
+        },
+        "marketing.csv": {
+          "bytes": 34259,
+          "rows": 180
+        },
+        "products.csv": {
+          "bytes": 3318,
+          "rows": 60
+        },
+        "sales.csv": {
+          "bytes": 199712,
+          "rows": 1500
+        }
+      },
+      "issue_count": 142,
+      "reconciliation_cents": {
+        "completed_orders": 699,
+        "discounts": 234254,
+        "estimated_cogs": 3497545,
+        "estimated_gross_profit": 3200542,
+        "gross_sales": 6932341,
+        "marketing_attributed_revenue": 2576692,
+        "marketing_spend": 17200382,
+        "marketing_unverified_revenue": 438096,
+        "marketing_verified_revenue": 2138596,
+        "net_sales": 6698087,
+        "shipping_charged": 152915,
+        "tax_collected": 347294,
+        "units_sold": 1749
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 3,
+        "products": 4,
+        "sales": 127
+      },
+      "repeat": 3,
+      "run_id": "run_5373e15a527234cf3d29",
+      "scale": 1,
+      "source_rows": {
+        "customers": 400,
+        "marketing": 180,
+        "products": 60,
+        "sales": 1500
+      },
+      "status": "published_with_rejections",
+      "warning_count": 7
+    },
+    {
+      "accepted_rows": {
+        "customers": 4000,
+        "marketing": 1770,
+        "products": 560,
+        "sales": 13730
+      },
+      "database_counts": {
+        "analytics_results": 19385,
+        "clean_customers": 4000,
+        "clean_marketing": 1770,
+        "clean_products": 560,
+        "clean_sales": 13730,
+        "raw_records": 21400,
+        "rejected_records": 1340,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 11.654967299000418,
+      "input_bytes_total": 2577800,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 207952,
+          "rows": 4000
+        },
+        "marketing.csv": {
+          "bytes": 341348,
+          "rows": 1800
+        },
+        "products.csv": {
+          "bytes": 32703,
+          "rows": 600
+        },
+        "sales.csv": {
+          "bytes": 1995797,
+          "rows": 15000
+        }
+      },
+      "issue_count": 1420,
+      "reconciliation_cents": {
+        "completed_orders": 6990,
+        "discounts": 2342540,
+        "estimated_cogs": 34975450,
+        "estimated_gross_profit": 32005420,
+        "gross_sales": 69323410,
+        "marketing_attributed_revenue": 25766920,
+        "marketing_spend": 172003820,
+        "marketing_unverified_revenue": 4380960,
+        "marketing_verified_revenue": 21385960,
+        "net_sales": 66980870,
+        "shipping_charged": 1529150,
+        "tax_collected": 3472940,
+        "units_sold": 17490
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 30,
+        "products": 40,
+        "sales": 1270
+      },
+      "repeat": 1,
+      "run_id": "run_e5ef81ba189cdb91eb70",
+      "scale": 10,
+      "source_rows": {
+        "customers": 4000,
+        "marketing": 1800,
+        "products": 600,
+        "sales": 15000
+      },
+      "status": "published_with_rejections",
+      "warning_count": 70
+    },
+    {
+      "accepted_rows": {
+        "customers": 4000,
+        "marketing": 1770,
+        "products": 560,
+        "sales": 13730
+      },
+      "database_counts": {
+        "analytics_results": 19385,
+        "clean_customers": 4000,
+        "clean_marketing": 1770,
+        "clean_products": 560,
+        "clean_sales": 13730,
+        "raw_records": 21400,
+        "rejected_records": 1340,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 11.396605432997603,
+      "input_bytes_total": 2577800,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 207952,
+          "rows": 4000
+        },
+        "marketing.csv": {
+          "bytes": 341348,
+          "rows": 1800
+        },
+        "products.csv": {
+          "bytes": 32703,
+          "rows": 600
+        },
+        "sales.csv": {
+          "bytes": 1995797,
+          "rows": 15000
+        }
+      },
+      "issue_count": 1420,
+      "reconciliation_cents": {
+        "completed_orders": 6990,
+        "discounts": 2342540,
+        "estimated_cogs": 34975450,
+        "estimated_gross_profit": 32005420,
+        "gross_sales": 69323410,
+        "marketing_attributed_revenue": 25766920,
+        "marketing_spend": 172003820,
+        "marketing_unverified_revenue": 4380960,
+        "marketing_verified_revenue": 21385960,
+        "net_sales": 66980870,
+        "shipping_charged": 1529150,
+        "tax_collected": 3472940,
+        "units_sold": 17490
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 30,
+        "products": 40,
+        "sales": 1270
+      },
+      "repeat": 2,
+      "run_id": "run_e5ef81ba189cdb91eb70",
+      "scale": 10,
+      "source_rows": {
+        "customers": 4000,
+        "marketing": 1800,
+        "products": 600,
+        "sales": 15000
+      },
+      "status": "published_with_rejections",
+      "warning_count": 70
+    },
+    {
+      "accepted_rows": {
+        "customers": 4000,
+        "marketing": 1770,
+        "products": 560,
+        "sales": 13730
+      },
+      "database_counts": {
+        "analytics_results": 19385,
+        "clean_customers": 4000,
+        "clean_marketing": 1770,
+        "clean_products": 560,
+        "clean_sales": 13730,
+        "raw_records": 21400,
+        "rejected_records": 1340,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 11.587677182000334,
+      "input_bytes_total": 2577800,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 207952,
+          "rows": 4000
+        },
+        "marketing.csv": {
+          "bytes": 341348,
+          "rows": 1800
+        },
+        "products.csv": {
+          "bytes": 32703,
+          "rows": 600
+        },
+        "sales.csv": {
+          "bytes": 1995797,
+          "rows": 15000
+        }
+      },
+      "issue_count": 1420,
+      "reconciliation_cents": {
+        "completed_orders": 6990,
+        "discounts": 2342540,
+        "estimated_cogs": 34975450,
+        "estimated_gross_profit": 32005420,
+        "gross_sales": 69323410,
+        "marketing_attributed_revenue": 25766920,
+        "marketing_spend": 172003820,
+        "marketing_unverified_revenue": 4380960,
+        "marketing_verified_revenue": 21385960,
+        "net_sales": 66980870,
+        "shipping_charged": 1529150,
+        "tax_collected": 3472940,
+        "units_sold": 17490
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 30,
+        "products": 40,
+        "sales": 1270
+      },
+      "repeat": 3,
+      "run_id": "run_e5ef81ba189cdb91eb70",
+      "scale": 10,
+      "source_rows": {
+        "customers": 4000,
+        "marketing": 1800,
+        "products": 600,
+        "sales": 15000
+      },
+      "status": "published_with_rejections",
+      "warning_count": 70
+    },
+    {
+      "accepted_rows": {
+        "customers": 20000,
+        "marketing": 8850,
+        "products": 2800,
+        "sales": 68650
+      },
+      "database_counts": {
+        "analytics_results": 96185,
+        "clean_customers": 20000,
+        "clean_marketing": 8850,
+        "clean_products": 2800,
+        "clean_sales": 68650,
+        "raw_records": 107000,
+        "rejected_records": 6700,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 58.83944198700192,
+      "input_bytes_total": 12887400,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 1039512,
+          "rows": 20000
+        },
+        "marketing.csv": {
+          "bytes": 1706188,
+          "rows": 9000
+        },
+        "products.csv": {
+          "bytes": 163303,
+          "rows": 3000
+        },
+        "sales.csv": {
+          "bytes": 9978397,
+          "rows": 75000
+        }
+      },
+      "issue_count": 7100,
+      "reconciliation_cents": {
+        "completed_orders": 34950,
+        "discounts": 11712700,
+        "estimated_cogs": 174877250,
+        "estimated_gross_profit": 160027100,
+        "gross_sales": 346617050,
+        "marketing_attributed_revenue": 128834600,
+        "marketing_spend": 860019100,
+        "marketing_unverified_revenue": 21904800,
+        "marketing_verified_revenue": 106929800,
+        "net_sales": 334904350,
+        "shipping_charged": 7645750,
+        "tax_collected": 17364700,
+        "units_sold": 87450
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 150,
+        "products": 200,
+        "sales": 6350
+      },
+      "repeat": 1,
+      "run_id": "run_6daefcc0896be2753e3e",
+      "scale": 50,
+      "source_rows": {
+        "customers": 20000,
+        "marketing": 9000,
+        "products": 3000,
+        "sales": 75000
+      },
+      "status": "published_with_rejections",
+      "warning_count": 350
+    },
+    {
+      "accepted_rows": {
+        "customers": 20000,
+        "marketing": 8850,
+        "products": 2800,
+        "sales": 68650
+      },
+      "database_counts": {
+        "analytics_results": 96185,
+        "clean_customers": 20000,
+        "clean_marketing": 8850,
+        "clean_products": 2800,
+        "clean_sales": 68650,
+        "raw_records": 107000,
+        "rejected_records": 6700,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 58.39138605900007,
+      "input_bytes_total": 12887400,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 1039512,
+          "rows": 20000
+        },
+        "marketing.csv": {
+          "bytes": 1706188,
+          "rows": 9000
+        },
+        "products.csv": {
+          "bytes": 163303,
+          "rows": 3000
+        },
+        "sales.csv": {
+          "bytes": 9978397,
+          "rows": 75000
+        }
+      },
+      "issue_count": 7100,
+      "reconciliation_cents": {
+        "completed_orders": 34950,
+        "discounts": 11712700,
+        "estimated_cogs": 174877250,
+        "estimated_gross_profit": 160027100,
+        "gross_sales": 346617050,
+        "marketing_attributed_revenue": 128834600,
+        "marketing_spend": 860019100,
+        "marketing_unverified_revenue": 21904800,
+        "marketing_verified_revenue": 106929800,
+        "net_sales": 334904350,
+        "shipping_charged": 7645750,
+        "tax_collected": 17364700,
+        "units_sold": 87450
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 150,
+        "products": 200,
+        "sales": 6350
+      },
+      "repeat": 2,
+      "run_id": "run_6daefcc0896be2753e3e",
+      "scale": 50,
+      "source_rows": {
+        "customers": 20000,
+        "marketing": 9000,
+        "products": 3000,
+        "sales": 75000
+      },
+      "status": "published_with_rejections",
+      "warning_count": 350
+    },
+    {
+      "accepted_rows": {
+        "customers": 20000,
+        "marketing": 8850,
+        "products": 2800,
+        "sales": 68650
+      },
+      "database_counts": {
+        "analytics_results": 96185,
+        "clean_customers": 20000,
+        "clean_marketing": 8850,
+        "clean_products": 2800,
+        "clean_sales": 68650,
+        "raw_records": 107000,
+        "rejected_records": 6700,
+        "source_files": 4
+      },
+      "elapsed_wall_seconds": 57.79821695300052,
+      "input_bytes_total": 12887400,
+      "input_files": {
+        "customers.csv": {
+          "bytes": 1039512,
+          "rows": 20000
+        },
+        "marketing.csv": {
+          "bytes": 1706188,
+          "rows": 9000
+        },
+        "products.csv": {
+          "bytes": 163303,
+          "rows": 3000
+        },
+        "sales.csv": {
+          "bytes": 9978397,
+          "rows": 75000
+        }
+      },
+      "issue_count": 7100,
+      "reconciliation_cents": {
+        "completed_orders": 34950,
+        "discounts": 11712700,
+        "estimated_cogs": 174877250,
+        "estimated_gross_profit": 160027100,
+        "gross_sales": 346617050,
+        "marketing_attributed_revenue": 128834600,
+        "marketing_spend": 860019100,
+        "marketing_unverified_revenue": 21904800,
+        "marketing_verified_revenue": 106929800,
+        "net_sales": 334904350,
+        "shipping_charged": 7645750,
+        "tax_collected": 17364700,
+        "units_sold": 87450
+      },
+      "rejected_rows": {
+        "customers": 0,
+        "marketing": 150,
+        "products": 200,
+        "sales": 6350
+      },
+      "repeat": 3,
+      "run_id": "run_6daefcc0896be2753e3e",
+      "scale": 50,
+      "source_rows": {
+        "customers": 20000,
+        "marketing": 9000,
+        "products": 3000,
+        "sales": 75000
+      },
+      "status": "published_with_rejections",
+      "warning_count": 350
+    }
+  ],
+  "storage_policy": "fresh temporary output/database/archive paths per repeat; removed on exit",
+  "summaries": [
+    {
+      "max_wall_seconds": 1.3981125110003632,
+      "median_wall_seconds": 1.3671248210011981,
+      "min_wall_seconds": 1.3475620229983178,
+      "repeats": 3,
+      "scale": 1
+    },
+    {
+      "max_wall_seconds": 11.654967299000418,
+      "median_wall_seconds": 11.587677182000334,
+      "min_wall_seconds": 11.396605432997603,
+      "repeats": 3,
+      "scale": 10
+    },
+    {
+      "max_wall_seconds": 58.83944198700192,
+      "median_wall_seconds": 58.39138605900007,
+      "min_wall_seconds": 57.79821695300052,
+      "repeats": 3,
+      "scale": 50
+    }
+  ],
+  "timing_scope": "run_pipeline only; includes reads, audit, transforms, archive, SQLite and CSV writes; excludes imports and fixture preparation"
+}

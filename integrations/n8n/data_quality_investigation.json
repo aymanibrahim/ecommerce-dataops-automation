@@ -1,0 +1,55 @@
+{
+  "name": "E-Commerce DataOps - Data Quality Investigation (template)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "ecommerce-dataops-quality",
+        "authentication": "none",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "6b93b638-6cc6-4f27-a9a6-10e200000001",
+      "name": "Project quality event",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [240, 300],
+      "webhookId": "ecommerce-dataops-quality"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const inputItems = $input.all();\nconst output = [];\nfor (const item of inputItems) {\n  const event = item.json.body ?? item.json;\n  if (!event || event.event_version !== '1.0' || typeof event.event_id !== 'string' || !/^[A-Za-z0-9._:-]{1,128}$/.test(event.event_id)) {\n    throw new Error('Invalid E-Commerce DataOps event envelope');\n  }\n  if (event.event_type !== 'data_quality.completed') {\n    continue;\n  }\n  if (typeof event.run_id !== 'string' || !/^[A-Za-z0-9_-]{1,128}$/.test(event.run_id)) {\n    throw new Error('Invalid run_id');\n  }\n  output.push({ json: { event_id: event.event_id, run_id: event.run_id } });\n}\nreturn output;"
+      },
+      "id": "6b93b638-6cc6-4f27-a9a6-10e200000002",
+      "name": "Validate event and select run",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "command": "uv run --python 3.14.6 python /ABSOLUTE/PATH/TO/REPOSITORY/scripts/run_automation.py --workflow data_quality_investigation --run-id '{{$json.run_id}}' --output-dir /ABSOLUTE/PATH/TO/REPOSITORY/outputs --database /ABSOLUTE/PATH/TO/REPOSITORY/data/ecommerce_dataops_automation.sqlite3 --automation-output-dir /ABSOLUTE/PATH/TO/REPOSITORY/outputs/automation"
+      },
+      "id": "6b93b638-6cc6-4f27-a9a6-10e200000003",
+      "name": "Run deterministic quality report",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [760, 300]
+    }
+  ],
+  "connections": {
+    "Project quality event": {
+      "main": [[{"node": "Validate event and select run", "type": "main", "index": 0}]]
+    },
+    "Validate event and select run": {
+      "main": [[{"node": "Run deterministic quality report", "type": "main", "index": 0}]]
+    }
+  },
+  "active": false,
+  "settings": {"executionOrder": "v1"},
+  "versionId": "6b93b638-6cc6-4f27-a9a6-10e200000004",
+  "meta": {"templateCredsSetupCompleted": false},
+  "id": "6b93b638-6cc6-4f27-a9a6-10e200000005",
+  "tags": []
+}

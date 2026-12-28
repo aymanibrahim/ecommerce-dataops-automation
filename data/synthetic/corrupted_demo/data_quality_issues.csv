@@ -1,0 +1,143 @@
+issue_id,dataset,source_csv_row,record_key,field,rule_code,severity,disposition,origin,source_value,demo_value,description
+DQ-0001,customers,1,C-00001,city,CITY_NAME_INCONSISTENT,warning,warn,injected,New York,new york,City value is a known alias or casing variant of 'New York'; retain the source text until an approved canonical crosswalk is applied.
+DQ-0002,customers,2,C-00002,city,CITY_NAME_INCONSISTENT,warning,warn,injected,New York,NYC,City value is a known alias or casing variant of 'New York'; retain the source text until an approved canonical crosswalk is applied.
+DQ-0003,customers,3,C-00003,city,CITY_NAME_INCONSISTENT,warning,warn,injected,London,LONDON,City value is a known alias or casing variant of 'London'; retain the source text until an approved canonical crosswalk is applied.
+DQ-0004,customers,4,C-00004,city,CITY_NAME_INCONSISTENT,warning,warn,injected,London,London City,City value is a known alias or casing variant of 'London'; retain the source text until an approved canonical crosswalk is applied.
+DQ-0005,customers,5,C-00005,city,CITY_NAME_INCONSISTENT,warning,warn,injected,Toronto,toronto,City value is a known alias or casing variant of 'Toronto'; retain the source text until an approved canonical crosswalk is applied.
+DQ-0006,customers,6,C-00006,city,CITY_NAME_INCONSISTENT,warning,warn,injected,Sydney,"Toronto, ON",City value is a known alias or casing variant of 'Toronto'; retain the source text until an approved canonical crosswalk is applied.
+DQ-0007,marketing,122,CMP-009|2026-01-03,spend_amount,VALUE_INVALID_MONEY,error,reject_row,injected,652.49,-652.49,Marketing spend must be nonnegative and use two decimal places.
+DQ-0008,marketing,135,CMP-009|2026-06-21,spend_amount,VALUE_INVALID_MONEY,error,reject_row,injected,1248.37,-1248.37,Marketing spend must be nonnegative and use two decimal places.
+DQ-0009,marketing,173,CMP-012|2026-04-20,spend_amount,VALUE_INVALID_MONEY,error,reject_row,injected,1202.96,-1202.96,Marketing spend must be nonnegative and use two decimal places.
+DQ-0010,products,11,P-0011,category,CATEGORY_INCONSISTENT,warning,warn,injected,Apparel,apparel,Category spelling differs from the canonical value 'Apparel'; standardize case and whitespace.
+DQ-0011,products,19,P-0019,category,VALUE_REQUIRED,error,reject_row,injected,Apparel,,Required product category is blank; product is not loadable to the clean dimension.
+DQ-0012,products,22,P-0022,category,VALUE_REQUIRED,error,reject_row,injected,Home,,Required product category is blank; product is not loadable to the clean dimension.
+DQ-0013,products,40,P-0040,category,VALUE_REQUIRED,error,reject_row,injected,Beauty,,Required product category is blank; product is not loadable to the clean dimension.
+DQ-0014,products,60,P-0060,category,VALUE_REQUIRED,error,reject_row,injected,Outdoor,,Required product category is blank; product is not loadable to the clean dimension.
+DQ-0015,sales,1,OL-0000001,order_id,ORDER_ATTRIBUTE_CONFLICT,error,reject_order_group,group_impact,ORD-000001,ORD-000001,"Reused order identifier ORD-000001 joins rows with conflicting date, customer, currency, or status; reject the full order group."
+DQ-0016,sales,2,OL-0000002,order_id,ORDER_ATTRIBUTE_CONFLICT,error,reject_order_group,group_impact,ORD-000001,ORD-000001,"Reused order identifier ORD-000001 joins rows with conflicting date, customer, currency, or status; reject the full order group."
+DQ-0017,sales,21,OL-0000021,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0018,sales,48,OL-0000048,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0019,sales,59,OL-0000059,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0020,sales,75,OL-0000075,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0021,sales,76,OL-0000076,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0022,sales,81,OL-0000081,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0023,sales,98,OL-0000098,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0024,sales,102,OL-0000102,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0025,sales,115,OL-0000115,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0026,sales,144,OL-0000144,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0027,sales,159,OL-0000159,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0028,sales,164,OL-0000164,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0029,sales,166,OL-0000166,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0030,sales,170,OL-0000170,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0031,sales,179,OL-0000179,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0032,sales,182,OL-0000182,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0033,sales,200,OL-0000200,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0034,sales,210,OL-0000210,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0035,sales,232,OL-0000232,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0036,sales,240,OL-0000240,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0037,sales,254,OL-0000254,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0038,sales,256,OL-0000256,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0039,sales,258,OL-0000258,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0040,sales,259,OL-0000259,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0041,sales,261,OL-0000261,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0042,sales,270,OL-0000270,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0043,sales,336,OL-0000336,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0044,sales,355,OL-0000355,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0045,sales,361,OL-0000361,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0046,sales,375,OL-0000375,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0047,sales,405,OL-0000405,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0048,sales,419,OL-0000419,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0049,sales,433,OL-0000433,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0050,sales,444,OL-0000444,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0051,sales,469,OL-0000469,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0052,sales,501,OL-0000501,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0053,sales,507,OL-0000507,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0054,sales,519,OL-0000519,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0055,sales,530,OL-0000530,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0056,sales,532,OL-0000532,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0057,sales,544,OL-0000544,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0058,sales,554,OL-0000554,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0059,sales,563,OL-0000563,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0060,sales,609,OL-0000609,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0061,sales,614,OL-0000614,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0062,sales,623,OL-0000623,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0063,sales,630,OL-0000630,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0064,sales,634,OL-0000634,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0065,sales,635,OL-0000635,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0066,sales,644,OL-0000644,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0067,sales,657,OL-0000657,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0068,sales,660,OL-0000660,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0069,sales,662,OL-0000662,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0070,sales,671,OL-0000671,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0071,sales,694,OL-0000694,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0072,sales,695,OL-0000695,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0073,sales,744,OL-0000744,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0074,sales,745,OL-0000745,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0075,sales,764,OL-0000764,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0076,sales,771,OL-0000771,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0077,sales,774,OL-0000774,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0078,sales,804,OL-0000804,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0079,sales,810,OL-0000810,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0080,sales,827,OL-0000827,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0081,sales,845,OL-0000845,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0082,sales,867,OL-0000867,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0083,sales,870,OL-0000870,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0084,sales,884,OL-0000884,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0085,sales,885,OL-0000885,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0086,sales,919,OL-0000919,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0087,sales,933,OL-0000933,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0088,sales,946,OL-0000946,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0089,sales,960,OL-0000960,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0090,sales,985,OL-0000985,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0091,sales,1005,OL-0001005,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0092,sales,1007,OL-0001007,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0093,sales,1015,OL-0001015,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0094,sales,1018,OL-0001018,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0095,sales,1028,OL-0001028,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0096,sales,1038,OL-0001038,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0097,sales,1047,OL-0001047,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0098,sales,1110,OL-0001110,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0099,sales,1112,OL-0001112,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0100,sales,1121,OL-0001121,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0101,sales,1137,OL-0001137,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0102,sales,1166,OL-0001166,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0103,sales,1179,OL-0001179,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0104,sales,1184,OL-0001184,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0105,sales,1208,OL-0001208,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0106,sales,1214,OL-0001214,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0107,sales,1217,OL-0001217,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0108,sales,1243,OL-0001243,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0109,sales,1260,OL-0001260,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0110,sales,1266,OL-0001266,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0111,sales,1278,OL-0001278,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0112,sales,1297,OL-0001297,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0113,sales,1307,OL-0001307,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0114,sales,1328,OL-0001328,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0115,sales,1333,OL-0001333,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0116,sales,1352,OL-0001352,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0117,sales,1361,OL-0001361,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0118,sales,1375,OL-0001375,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0119,sales,1380,OL-0001380,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0022,P-0022,Referenced product is rejected because its required category is blank.
+DQ-0120,sales,1382,OL-0001382,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0121,sales,1385,OL-0001385,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0122,sales,1403,OL-0001403,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0123,sales,1404,OL-0001404,order_date,VALUE_REQUIRED,error,reject_row,injected,2026-01-28,,Required order date is blank.
+DQ-0124,sales,1408,OL-0001408,customer_id,VALUE_REQUIRED,error,reject_row,injected,C-00333,,Required customer identifier is blank.
+DQ-0125,sales,1416,OL-0001416,product_id,FK_PRODUCT_MISSING,error,reject_row,injected,P-0040,P-UNKNOWN-002,Product identifier does not resolve to an accepted product in this snapshot.
+DQ-0126,sales,1428,OL-0001428,product_id,FK_PRODUCT_MISSING,error,reject_row,injected,P-0058,P-UNKNOWN-001,Product identifier does not resolve to an accepted product in this snapshot.
+DQ-0127,sales,1429,OL-0001429,quantity,VALUE_QUANTITY_NONPOSITIVE,error,reject_row,injected,1,-2,Sales quantity must be a positive integer.
+DQ-0128,sales,1431,OL-0001431,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0129,sales,1434,OL-0001434,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0130,sales,1436,OL-0001436,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0040,P-0040,Referenced product is rejected because its required category is blank.
+DQ-0131,sales,1437,OL-0001437,customer_id,FK_CUSTOMER_MISSING,error,reject_row,injected,C-00056,C-UNKNOWN-001,Customer identifier does not resolve to an accepted customer in this snapshot.
+DQ-0132,sales,1444,OL-0001444,quantity,VALUE_QUANTITY_NONPOSITIVE,error,reject_row,injected,1,-2,Sales quantity must be a positive integer.
+DQ-0133,sales,1445,OL-0001445,order_date,VALUE_REQUIRED,error,reject_row,injected,2026-05-05,,Required order date is blank.
+DQ-0134,sales,1449,OL-0001449,customer_id,VALUE_REQUIRED,error,reject_row,injected,C-00051,,Required customer identifier is blank.
+DQ-0135,sales,1457,OL-0001457,customer_id,FK_CUSTOMER_MISSING,error,reject_row,injected,C-00287,C-UNKNOWN-002,Customer identifier does not resolve to an accepted customer in this snapshot.
+DQ-0136,sales,1463,OL-0001463,customer_id,VALUE_REQUIRED,error,reject_row,injected,C-00128,,Required customer identifier is blank.
+DQ-0137,sales,1470,OL-0001470,quantity,VALUE_QUANTITY_NONPOSITIVE,error,reject_row,injected,2,-2,Sales quantity must be a positive integer.
+DQ-0138,sales,1475,OL-0001475,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0139,sales,1476,OL-0001476,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0060,P-0060,Referenced product is rejected because its required category is blank.
+DQ-0140,sales,1496,OL-0001496,order_date,VALUE_REQUIRED,error,reject_row,injected,2026-06-17,,Required order date is blank.
+DQ-0141,sales,1500,OL-0001500,product_id,FK_PRODUCT_MISSING,error,reject_row,downstream_dimension_rejection,P-0019,P-0019,Referenced product is rejected because its required category is blank.
+DQ-0142,sales,1500,OL-0001500,order_id,ORDER_ATTRIBUTE_CONFLICT,error,reject_order_group,injected,ORD-000800,ORD-000001,"Reused order identifier ORD-000001 joins rows with conflicting date, customer, currency, or status; reject the full order group."

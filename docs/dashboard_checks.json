@@ -1,0 +1,520 @@
+[
+  {
+    "scheme": "dark",
+    "tab": "Executive Overview",
+    "width": 1440,
+    "open": true,
+    "count": 6,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Executive Overview",
+    "width": 1280,
+    "open": true,
+    "count": 6,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Executive Overview",
+    "width": 1152,
+    "open": true,
+    "count": 6,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Executive Overview",
+    "width": 1024,
+    "open": true,
+    "count": 6,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Executive Overview",
+    "width": 900,
+    "open": true,
+    "count": 6,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Executive Overview",
+    "width": 800,
+    "open": true,
+    "count": 6,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Executive Overview",
+    "width": 390,
+    "open": false,
+    "count": 6,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Marketing Analytics",
+    "width": 1440,
+    "open": true,
+    "count": 11,
+    "minContrast": 14,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 14,
+      "dark": true,
+      "lines": 1,
+      "size": 23.88,
+      "card": 233,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "dark",
+    "tab": "Marketing Analytics",
+    "width": 1280,
+    "open": true,
+    "count": 11,
+    "minContrast": 14,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 14,
+      "dark": true,
+      "lines": 1,
+      "size": 32,
+      "card": 402,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "dark",
+    "tab": "Marketing Analytics",
+    "width": 1152,
+    "open": true,
+    "count": 11,
+    "minContrast": 14,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 14,
+      "dark": true,
+      "lines": 1,
+      "size": 32,
+      "card": 338,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "dark",
+    "tab": "Marketing Analytics",
+    "width": 1024,
+    "open": true,
+    "count": 11,
+    "minContrast": 14,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 14,
+      "dark": true,
+      "lines": 1,
+      "size": 28.8,
+      "card": 274,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "dark",
+    "tab": "Marketing Analytics",
+    "width": 900,
+    "open": true,
+    "count": 11,
+    "minContrast": 14,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 14,
+      "dark": true,
+      "lines": 1,
+      "size": 32,
+      "card": 440,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "dark",
+    "tab": "Marketing Analytics",
+    "width": 800,
+    "open": true,
+    "count": 11,
+    "minContrast": 14,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 14,
+      "dark": true,
+      "lines": 1,
+      "size": 23.04,
+      "card": 226,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "dark",
+    "tab": "Marketing Analytics",
+    "width": 390,
+    "open": false,
+    "count": 11,
+    "minContrast": 14,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 14,
+      "dark": true,
+      "lines": 1,
+      "size": 32,
+      "card": 358,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "dark",
+    "tab": "Data Quality",
+    "width": 1440,
+    "open": true,
+    "count": 8,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Data Quality",
+    "width": 1280,
+    "open": true,
+    "count": 8,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Data Quality",
+    "width": 1152,
+    "open": true,
+    "count": 8,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Data Quality",
+    "width": 1024,
+    "open": true,
+    "count": 8,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Data Quality",
+    "width": 900,
+    "open": true,
+    "count": 8,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Data Quality",
+    "width": 800,
+    "open": true,
+    "count": 8,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "dark",
+    "tab": "Data Quality",
+    "width": 390,
+    "open": false,
+    "count": 8,
+    "minContrast": 14,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Executive Overview",
+    "width": 1440,
+    "open": true,
+    "count": 6,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Executive Overview",
+    "width": 1280,
+    "open": true,
+    "count": 6,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Executive Overview",
+    "width": 1152,
+    "open": true,
+    "count": 6,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Executive Overview",
+    "width": 1024,
+    "open": true,
+    "count": 6,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Executive Overview",
+    "width": 900,
+    "open": true,
+    "count": 6,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Executive Overview",
+    "width": 800,
+    "open": true,
+    "count": 6,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Executive Overview",
+    "width": 390,
+    "open": false,
+    "count": 6,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Marketing Analytics",
+    "width": 1440,
+    "open": true,
+    "count": 11,
+    "minContrast": 12.8,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 12.8,
+      "dark": false,
+      "lines": 1,
+      "size": 23.88,
+      "card": 233,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "light",
+    "tab": "Marketing Analytics",
+    "width": 1280,
+    "open": true,
+    "count": 11,
+    "minContrast": 12.8,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 12.8,
+      "dark": false,
+      "lines": 1,
+      "size": 32,
+      "card": 402,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "light",
+    "tab": "Marketing Analytics",
+    "width": 1152,
+    "open": true,
+    "count": 11,
+    "minContrast": 12.8,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 12.8,
+      "dark": false,
+      "lines": 1,
+      "size": 32,
+      "card": 338,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "light",
+    "tab": "Marketing Analytics",
+    "width": 1024,
+    "open": true,
+    "count": 11,
+    "minContrast": 12.8,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 12.8,
+      "dark": false,
+      "lines": 1,
+      "size": 28.8,
+      "card": 274,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "light",
+    "tab": "Marketing Analytics",
+    "width": 900,
+    "open": true,
+    "count": 11,
+    "minContrast": 12.8,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 12.8,
+      "dark": false,
+      "lines": 1,
+      "size": 32,
+      "card": 440,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "light",
+    "tab": "Marketing Analytics",
+    "width": 800,
+    "open": true,
+    "count": 11,
+    "minContrast": 12.8,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 12.8,
+      "dark": false,
+      "lines": 1,
+      "size": 23.04,
+      "card": 226,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "light",
+    "tab": "Marketing Analytics",
+    "width": 390,
+    "open": false,
+    "count": 11,
+    "minContrast": 12.8,
+    "bad": 0,
+    "spend": {
+      "label": "Advertising expenditure",
+      "value": "USD 172,003.82",
+      "contrast": 12.8,
+      "dark": false,
+      "lines": 1,
+      "size": 32,
+      "card": 358,
+      "fits": true
+    }
+  },
+  {
+    "scheme": "light",
+    "tab": "Data Quality",
+    "width": 1440,
+    "open": true,
+    "count": 8,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Data Quality",
+    "width": 1280,
+    "open": true,
+    "count": 8,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Data Quality",
+    "width": 1152,
+    "open": true,
+    "count": 8,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Data Quality",
+    "width": 1024,
+    "open": true,
+    "count": 8,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Data Quality",
+    "width": 900,
+    "open": true,
+    "count": 8,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Data Quality",
+    "width": 800,
+    "open": true,
+    "count": 8,
+    "minContrast": 12.8,
+    "bad": 0
+  },
+  {
+    "scheme": "light",
+    "tab": "Data Quality",
+    "width": 390,
+    "open": false,
+    "count": 8,
+    "minContrast": 12.8,
+    "bad": 0
+  }
+]

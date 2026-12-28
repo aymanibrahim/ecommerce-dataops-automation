@@ -1,0 +1,94 @@
+# E-Commerce DataOps & AI Automation Platform
+# Keep uv.lock, .python-version, .github/, screenshots/ and source files in Git.
+
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.venv-*/
+.python_history
+
+# Build and packaging artifacts
+/build/
+/dist/
+*.egg-info/
+*.whl
+
+# Secrets and local configuration
+.env
+.env.*
+!/.env.example
+.envrc
+.streamlit/secrets.toml
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+.uv_cache/
+uv_cache/
+.ipynb_checkpoints/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Ignore local data, including raw inputs, archives and staging directories.
+# Only the documented synthetic fixtures belong in version control.
+/data/*
+!/data/synthetic/
+!/data/README.md
+
+# Local databases, sidecars, journals, and common embedded database formats.
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.duckdb
+*.duckdb-*
+*.duckdb.wal
+
+# Ignore run snapshots, automation state and unlisted exports by default.
+# These 12 CSVs are test fixtures. Review changes before staging them:
+# Git cannot distinguish synthetic and real records by filename.
+outputs/*
+!outputs/quality_report.csv
+!outputs/rejected_records.csv
+!outputs/cleaned_sales.csv
+!outputs/cleaned_customers.csv
+!outputs/cleaned_products.csv
+!outputs/cleaned_marketing.csv
+!outputs/daily_sales.csv
+!outputs/product_performance.csv
+!outputs/category_performance.csv
+!outputs/channel_performance.csv
+!outputs/marketing_performance.csv
+!outputs/marketing_reconciliation.csv
+
+# Distribution files are separate from the repository.
+*.zip
+/EXPORT_MANIFEST.md
+
+# Logs and editor/OS files
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

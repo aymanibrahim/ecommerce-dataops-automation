@@ -1,0 +1,54 @@
+{
+  "audited_findings": 142,
+  "audited_findings_by_rule_code": {
+    "CATEGORY_INCONSISTENT": 1,
+    "CITY_NAME_INCONSISTENT": 6,
+    "FK_CUSTOMER_MISSING": 2,
+    "FK_PRODUCT_MISSING": 114,
+    "ORDER_ATTRIBUTE_CONFLICT": 3,
+    "VALUE_INVALID_MONEY": 3,
+    "VALUE_QUANTITY_NONPOSITIVE": 3,
+    "VALUE_REQUIRED": 10
+  },
+  "contract_version": "1.3",
+  "currency_code": "USD",
+  "data_files_sha256": {
+    "clean_reference/customers.csv": "677e0999087fdc7084cd4f434f2d762b0dc54de4aa58191e7891471222b21d60",
+    "clean_reference/marketing.csv": "c9b14b5466d5c9d0616223bb47d06c8fea0c055b10797216f2f6cdff19f27580",
+    "clean_reference/products.csv": "1cde234df2f4fbc1dd12dc54e3a43bf6dfd44f9109b80eab10337d3f07709668",
+    "clean_reference/sales.csv": "f93e93c9bc448e3c38d50faa5ff903a143d9a46ae0c1ec2ece99498181892aa3",
+    "corrupted_demo/customers.csv": "42d913282078ce175f60e0aec98fdb12ed422236cbf9ebdf4ff2f789516a18f5",
+    "corrupted_demo/data_quality_issues.csv": "3af0956df583491c30cc0b4eb6334fdeea32474bd658c124ee8b1878b78a02e0",
+    "corrupted_demo/marketing.csv": "74280d84be770b7ad1ae59d1e994f605c728a545e2dbf70062e2adf06f4cbba8",
+    "corrupted_demo/products.csv": "d68bce3e20e07caf4e969e25d8eabe17e07a824212332018ed7c16636135c2df",
+    "corrupted_demo/sales.csv": "2893b0567ad6796790881cebe5d772b0e4a5fd395d830748337e1a7665dfad6b"
+  },
+  "date_range": {
+    "end": "2026-06-30",
+    "start": "2026-01-01"
+  },
+  "estimated_clean_loadable_rows_after_documented_rules": {
+    "customers": 400,
+    "marketing": 177,
+    "products": 56,
+    "sales": 1373
+  },
+  "generator": "scripts/generate_synthetic_data.py",
+  "generator_version": "1.1.0",
+  "injected_mutations": 28,
+  "row_counts": {
+    "clean_reference": {
+      "customers": 400,
+      "marketing": 180,
+      "products": 60,
+      "sales": 1500
+    },
+    "corrupted_demo": {
+      "customers": 400,
+      "marketing": 180,
+      "products": 60,
+      "sales": 1500
+    }
+  },
+  "seed": 20261227
+}
