@@ -1,10 +1,10 @@
 source_row_number,customer_id,signup_date,country_code,city,acquisition_channel
-1,C-00001,2025-12-30,US,new york,organic_search
-2,C-00002,2025-10-09,US,NYC,referral
-3,C-00003,2025-11-17,GB,LONDON,organic_search
-4,C-00004,2025-10-29,GB,London City,social
-5,C-00005,2025-11-22,CA,toronto,social
-6,C-00006,2025-10-13,AU,"Toronto, ON",direct
+1,C-00001,2025-12-30,US,New York,organic_search
+2,C-00002,2025-10-09,US,New York,referral
+3,C-00003,2025-11-17,GB,London,organic_search
+4,C-00004,2025-10-29,GB,London,social
+5,C-00005,2025-11-22,CA,Toronto,social
+6,C-00006,2025-10-13,AU,Sydney,direct
 7,C-00007,2025-11-21,GB,Bristol,paid_search
 8,C-00008,2025-11-03,AU,Sydney,direct
 9,C-00009,2025-11-12,GB,Leeds,email

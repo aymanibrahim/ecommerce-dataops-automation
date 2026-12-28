@@ -6,27 +6,27 @@ source_row_number,campaign_id,activity_date,campaign_name,channel,impressions,cl
 5,CMP-001,2026-01-13,Brand search,paid_search,36402,59,1,1024.07,74.16,USD,74.16,0.00,1
 6,CMP-001,2026-01-29,Brand search,paid_search,38047,83,1,643.07,12.21,USD,12.21,0.00,1
 7,CMP-001,2026-01-31,Brand search,paid_search,35901,161,0,1086.07,0.00,USD,0.00,0.00,0
-8,CMP-001,2026-02-15,Brand search,paid_search,22009,345,3,1489.69,281.17,USD,134.90,146.27,2
+8,CMP-001,2026-02-15,Brand search,paid_search,22009,345,3,1489.69,281.17,USD,281.17,0.00,3
 9,CMP-001,2026-03-02,Brand search,paid_search,24620,888,0,105.76,0.00,USD,0.00,0.00,0
 10,CMP-001,2026-03-19,Brand search,paid_search,85112,3258,1,690.54,150.21,USD,150.21,0.00,1
 11,CMP-001,2026-03-31,Brand search,paid_search,86144,2053,1,1060.54,98.61,USD,98.61,0.00,1
 12,CMP-001,2026-04-01,Brand search,paid_search,22550,1457,1,1419.77,102.55,USD,102.55,0.00,1
-13,CMP-001,2026-04-25,Brand search,paid_search,82773,492,1,662.93,48.64,USD,0.00,48.64,0
-14,CMP-001,2026-05-08,Brand search,paid_search,85209,2919,2,1615.05,204.92,USD,0.00,204.92,0
+13,CMP-001,2026-04-25,Brand search,paid_search,82773,492,1,662.93,48.64,USD,48.64,0.00,1
+14,CMP-001,2026-05-08,Brand search,paid_search,85209,2919,2,1615.05,204.92,USD,204.92,0.00,2
 15,CMP-001,2026-06-26,Brand search,paid_search,42512,2409,1,277.03,28.47,USD,28.47,0.00,1
 16,CMP-002,2026-01-03,Category search,paid_search,60020,4033,2,460.58,111.52,USD,111.52,0.00,2
-17,CMP-002,2026-01-09,Category search,paid_search,76270,3591,3,1639.48,250.34,USD,182.92,67.42,2
+17,CMP-002,2026-01-09,Category search,paid_search,76270,3591,3,1639.48,250.34,USD,250.34,0.00,3
 18,CMP-002,2026-01-21,Category search,paid_search,73125,4045,2,420.39,88.35,USD,88.35,0.00,2
 19,CMP-002,2026-02-06,Category search,paid_search,27207,770,1,1083.59,50.97,USD,50.97,0.00,1
 20,CMP-002,2026-02-11,Category search,paid_search,54369,1415,2,685.62,158.00,USD,158.00,0.00,2
-21,CMP-002,2026-02-26,Category search,paid_search,72895,4141,3,1799.78,359.59,USD,278.06,81.53,2
-22,CMP-002,2026-03-11,Category search,paid_search,41385,1858,2,1518.74,232.72,USD,101.24,131.48,1
+21,CMP-002,2026-02-26,Category search,paid_search,72895,4141,3,1799.78,359.59,USD,359.59,0.00,3
+22,CMP-002,2026-03-11,Category search,paid_search,41385,1858,2,1518.74,232.72,USD,232.72,0.00,2
 23,CMP-002,2026-03-13,Category search,paid_search,12994,104,1,504.58,55.34,USD,55.34,0.00,1
 24,CMP-002,2026-04-01,Category search,paid_search,34239,1800,0,1665.19,0.00,USD,0.00,0.00,0
 25,CMP-002,2026-04-03,Category search,paid_search,29329,1915,1,261.62,98.25,USD,98.25,0.00,1
-26,CMP-002,2026-04-08,Category search,paid_search,47957,3108,3,1229.46,444.91,USD,350.39,94.52,2
-27,CMP-002,2026-04-21,Category search,paid_search,21183,288,3,352.91,153.35,USD,26.90,126.45,1
-28,CMP-002,2026-06-08,Category search,paid_search,87192,439,3,1544.09,185.74,USD,163.51,22.23,2
+26,CMP-002,2026-04-08,Category search,paid_search,47957,3108,3,1229.46,444.91,USD,444.91,0.00,3
+27,CMP-002,2026-04-21,Category search,paid_search,21183,288,3,352.91,153.35,USD,153.35,0.00,3
+28,CMP-002,2026-06-08,Category search,paid_search,87192,439,3,1544.09,185.74,USD,185.74,0.00,3
 29,CMP-002,2026-06-18,Category search,paid_search,24881,645,3,1173.51,466.38,USD,466.38,0.00,3
 30,CMP-002,2026-06-30,Category search,paid_search,13057,216,2,804.11,308.53,USD,308.53,0.00,2
 31,CMP-003,2026-01-15,New collection social,paid_social,48469,2804,1,1348.18,36.39,USD,36.39,0.00,1
@@ -37,11 +37,11 @@ source_row_number,campaign_id,activity_date,campaign_name,channel,impressions,cl
 36,CMP-003,2026-03-08,New collection social,paid_social,14743,616,1,277.07,83.88,USD,83.88,0.00,1
 37,CMP-003,2026-03-12,New collection social,paid_social,86936,1026,1,1048.45,127.90,USD,127.90,0.00,1
 38,CMP-003,2026-03-28,New collection social,paid_social,86623,2395,3,313.59,496.40,USD,496.40,0.00,3
-39,CMP-003,2026-04-04,New collection social,paid_social,47551,276,3,381.03,306.39,USD,239.81,66.58,2
+39,CMP-003,2026-04-04,New collection social,paid_social,47551,276,3,381.03,306.39,USD,306.39,0.00,3
 40,CMP-003,2026-04-13,New collection social,paid_social,23643,1361,2,1517.29,132.84,USD,132.84,0.00,2
 41,CMP-003,2026-04-17,New collection social,paid_social,9802,408,0,303.75,0.00,USD,0.00,0.00,0
 42,CMP-003,2026-04-25,New collection social,paid_social,52954,2178,2,1561.63,179.11,USD,179.11,0.00,2
-43,CMP-003,2026-05-05,New collection social,paid_social,21201,1135,3,1563.56,251.97,USD,152.45,99.52,2
+43,CMP-003,2026-05-05,New collection social,paid_social,21201,1135,3,1563.56,251.97,USD,251.97,0.00,3
 44,CMP-003,2026-06-12,New collection social,paid_social,35981,1010,1,1401.63,91.87,USD,91.87,0.00,1
 45,CMP-003,2026-06-24,New collection social,paid_social,35939,1276,2,693.00,97.05,USD,97.05,0.00,2
 46,CMP-004,2026-01-20,Retargeting social,paid_social,86263,5491,1,1344.70,122.67,USD,122.67,0.00,1
@@ -50,29 +50,29 @@ source_row_number,campaign_id,activity_date,campaign_name,channel,impressions,cl
 49,CMP-004,2026-02-20,Retargeting social,paid_social,38319,872,2,1074.30,80.88,USD,80.88,0.00,2
 50,CMP-004,2026-02-27,Retargeting social,paid_social,87899,3156,2,179.98,156.00,USD,156.00,0.00,2
 51,CMP-004,2026-03-03,Retargeting social,paid_social,54812,3435,2,268.87,333.59,USD,333.59,0.00,2
-52,CMP-004,2026-03-10,Retargeting social,paid_social,27619,1369,3,166.12,256.45,USD,110.27,146.18,2
+52,CMP-004,2026-03-10,Retargeting social,paid_social,27619,1369,3,166.12,256.45,USD,256.45,0.00,3
 53,CMP-004,2026-03-19,Retargeting social,paid_social,60594,3088,0,399.81,0.00,USD,0.00,0.00,0
 54,CMP-004,2026-03-30,Retargeting social,paid_social,25289,899,2,87.80,96.51,USD,96.51,0.00,2
-55,CMP-004,2026-04-02,Retargeting social,paid_social,55332,2106,2,695.29,227.41,USD,153.43,73.98,1
+55,CMP-004,2026-04-02,Retargeting social,paid_social,55332,2106,2,695.29,227.41,USD,227.41,0.00,2
 56,CMP-004,2026-04-08,Retargeting social,paid_social,17733,1070,0,1105.64,0.00,USD,0.00,0.00,0
 57,CMP-004,2026-05-26,Retargeting social,paid_social,59776,3366,2,937.97,58.49,USD,58.49,0.00,2
 58,CMP-004,2026-06-04,Retargeting social,paid_social,67419,4134,2,361.45,147.68,USD,147.68,0.00,2
 59,CMP-004,2026-06-21,Retargeting social,paid_social,26443,831,2,1180.22,238.05,USD,238.05,0.00,2
-60,CMP-004,2026-06-22,Retargeting social,paid_social,64496,381,3,617.88,266.30,USD,92.47,173.83,2
-61,CMP-005,2026-01-28,Monthly newsletter,email,76043,1820,2,1310.72,242.15,USD,190.76,51.39,1
+60,CMP-004,2026-06-22,Retargeting social,paid_social,64496,381,3,617.88,266.30,USD,266.30,0.00,3
+61,CMP-005,2026-01-28,Monthly newsletter,email,76043,1820,2,1310.72,242.15,USD,242.15,0.00,2
 62,CMP-005,2026-01-31,Monthly newsletter,email,22210,490,0,1642.01,0.00,USD,0.00,0.00,0
 63,CMP-005,2026-02-15,Monthly newsletter,email,60589,2071,1,1197.94,45.92,USD,45.92,0.00,1
-64,CMP-005,2026-03-08,Monthly newsletter,email,19181,831,2,799.04,157.93,USD,64.35,93.58,1
+64,CMP-005,2026-03-08,Monthly newsletter,email,19181,831,2,799.04,157.93,USD,157.93,0.00,2
 65,CMP-005,2026-03-16,Monthly newsletter,email,7592,107,1,858.92,56.57,USD,56.57,0.00,1
 66,CMP-005,2026-03-17,Monthly newsletter,email,9581,428,2,1117.41,271.37,USD,271.37,0.00,2
 67,CMP-005,2026-04-05,Monthly newsletter,email,27882,1290,3,850.55,221.71,USD,221.71,0.00,3
-68,CMP-005,2026-04-13,Monthly newsletter,email,7400,98,2,203.88,133.76,USD,38.90,94.86,1
+68,CMP-005,2026-04-13,Monthly newsletter,email,7400,98,2,203.88,133.76,USD,133.76,0.00,2
 69,CMP-005,2026-04-26,Monthly newsletter,email,21038,906,2,556.53,179.02,USD,179.02,0.00,2
 70,CMP-005,2026-05-05,Monthly newsletter,email,77763,4031,3,1707.98,383.31,USD,383.31,0.00,3
 71,CMP-005,2026-05-12,Monthly newsletter,email,88327,1941,1,416.82,37.07,USD,37.07,0.00,1
 72,CMP-005,2026-06-03,Monthly newsletter,email,87781,311,1,522.02,40.55,USD,40.55,0.00,1
 73,CMP-005,2026-06-22,Monthly newsletter,email,50818,2867,2,1543.38,252.10,USD,252.10,0.00,2
-74,CMP-005,2026-06-25,Monthly newsletter,email,38370,1138,1,138.47,82.36,USD,0.00,82.36,0
+74,CMP-005,2026-06-25,Monthly newsletter,email,38370,1138,1,138.47,82.36,USD,82.36,0.00,1
 75,CMP-005,2026-06-28,Monthly newsletter,email,81487,1377,3,1331.93,253.18,USD,253.18,0.00,3
 76,CMP-006,2026-01-03,Prospecting display,display,20933,203,1,964.47,80.47,USD,80.47,0.00,1
 77,CMP-006,2026-01-20,Prospecting display,display,68097,1614,2,850.35,142.76,USD,142.76,0.00,2
@@ -84,20 +84,20 @@ source_row_number,campaign_id,activity_date,campaign_name,channel,impressions,cl
 83,CMP-006,2026-04-05,Prospecting display,display,53261,391,1,1222.59,88.61,USD,88.61,0.00,1
 84,CMP-006,2026-04-12,Prospecting display,display,25041,475,2,502.78,172.27,USD,172.27,0.00,2
 85,CMP-006,2026-05-01,Prospecting display,display,57326,3647,2,783.85,244.56,USD,244.56,0.00,2
-86,CMP-006,2026-05-02,Prospecting display,display,46080,2010,3,581.73,268.41,USD,108.46,159.95,1
+86,CMP-006,2026-05-02,Prospecting display,display,46080,2010,3,581.73,268.41,USD,268.41,0.00,3
 87,CMP-006,2026-05-04,Prospecting display,display,68344,3706,2,1458.27,319.67,USD,319.67,0.00,2
 88,CMP-006,2026-05-25,Prospecting display,display,71202,2205,1,362.53,100.37,USD,100.37,0.00,1
 89,CMP-006,2026-06-16,Prospecting display,display,55630,523,1,1355.16,37.57,USD,37.57,0.00,1
 90,CMP-006,2026-06-19,Prospecting display,display,28314,1796,1,604.37,81.19,USD,81.19,0.00,1
 91,CMP-007,2026-01-01,Partner referrals,affiliate,7652,521,1,253.65,52.23,USD,52.23,0.00,1
-92,CMP-007,2026-01-05,Partner referrals,affiliate,69898,2382,2,652.25,192.41,USD,149.66,42.75,1
+92,CMP-007,2026-01-05,Partner referrals,affiliate,69898,2382,2,652.25,192.41,USD,192.41,0.00,2
 93,CMP-007,2026-01-20,Partner referrals,affiliate,22211,1419,0,1599.24,0.00,USD,0.00,0.00,0
 94,CMP-007,2026-01-21,Partner referrals,affiliate,31141,2000,2,1715.95,194.28,USD,194.28,0.00,2
 95,CMP-007,2026-01-26,Partner referrals,affiliate,78422,2806,1,849.90,137.03,USD,137.03,0.00,1
 96,CMP-007,2026-02-12,Partner referrals,affiliate,60649,4082,1,1774.98,40.70,USD,40.70,0.00,1
-97,CMP-007,2026-02-13,Partner referrals,affiliate,10802,83,2,1539.61,199.97,USD,96.77,103.20,1
+97,CMP-007,2026-02-13,Partner referrals,affiliate,10802,83,2,1539.61,199.97,USD,199.97,0.00,2
 98,CMP-007,2026-02-21,Partner referrals,affiliate,57529,2918,1,231.87,114.67,USD,114.67,0.00,1
-99,CMP-007,2026-05-02,Partner referrals,affiliate,64235,4259,2,1226.85,334.11,USD,50.03,284.08,1
+99,CMP-007,2026-05-02,Partner referrals,affiliate,64235,4259,2,1226.85,334.11,USD,334.11,0.00,2
 100,CMP-007,2026-05-09,Partner referrals,affiliate,52731,933,2,1012.09,239.41,USD,239.41,0.00,2
 101,CMP-007,2026-05-13,Partner referrals,affiliate,52931,2050,2,1634.56,200.96,USD,200.96,0.00,2
 102,CMP-007,2026-05-15,Partner referrals,affiliate,14828,1027,2,1623.59,63.46,USD,63.46,0.00,2
@@ -112,26 +112,28 @@ source_row_number,campaign_id,activity_date,campaign_name,channel,impressions,cl
 111,CMP-008,2026-04-10,Shopping ads,paid_search,33091,534,1,44.20,45.77,USD,45.77,0.00,1
 112,CMP-008,2026-04-21,Shopping ads,paid_search,9430,8,0,459.48,0.00,USD,0.00,0.00,0
 113,CMP-008,2026-04-26,Shopping ads,paid_search,79895,2935,2,1791.17,262.61,USD,262.61,0.00,2
-114,CMP-008,2026-05-06,Shopping ads,paid_search,49578,1056,3,642.21,304.37,USD,175.34,129.03,2
+114,CMP-008,2026-05-06,Shopping ads,paid_search,49578,1056,3,642.21,304.37,USD,304.37,0.00,3
 115,CMP-008,2026-05-16,Shopping ads,paid_search,58308,3646,1,1336.11,24.43,USD,24.43,0.00,1
 116,CMP-008,2026-05-19,Shopping ads,paid_search,21322,1336,1,1188.41,92.00,USD,92.00,0.00,1
 117,CMP-008,2026-05-22,Shopping ads,paid_search,87344,1785,2,1667.36,153.34,USD,153.34,0.00,2
 118,CMP-008,2026-05-29,Shopping ads,paid_search,66462,4217,3,452.94,349.15,USD,349.15,0.00,3
-119,CMP-008,2026-06-01,Shopping ads,paid_search,87438,6048,3,316.54,105.24,USD,51.20,54.04,2
+119,CMP-008,2026-06-01,Shopping ads,paid_search,87438,6048,3,316.54,105.24,USD,105.24,0.00,3
 120,CMP-008,2026-06-27,Shopping ads,paid_search,61871,114,0,200.01,0.00,USD,0.00,0.00,0
-121,CMP-009,2026-01-01,Seasonal promotion,paid_social,48527,121,2,631.83,240.19,USD,73.73,166.46,1
+121,CMP-009,2026-01-01,Seasonal promotion,paid_social,48527,121,2,631.83,240.19,USD,240.19,0.00,2
+122,CMP-009,2026-01-03,Seasonal promotion,paid_social,39858,227,0,652.49,0.00,USD,0.00,0.00,0
 123,CMP-009,2026-01-06,Seasonal promotion,paid_social,71623,546,1,1667.36,60.27,USD,60.27,0.00,1
 124,CMP-009,2026-01-14,Seasonal promotion,paid_social,71874,3933,2,1600.01,138.54,USD,138.54,0.00,2
 125,CMP-009,2026-01-16,Seasonal promotion,paid_social,18418,668,2,1706.52,143.75,USD,143.75,0.00,2
 126,CMP-009,2026-01-20,Seasonal promotion,paid_social,89826,3906,0,603.72,0.00,USD,0.00,0.00,0
-127,CMP-009,2026-01-23,Seasonal promotion,paid_social,14533,556,3,1607.56,622.84,USD,198.10,424.74,1
-128,CMP-009,2026-01-24,Seasonal promotion,paid_social,35593,1848,3,346.20,178.10,USD,40.96,137.14,2
+127,CMP-009,2026-01-23,Seasonal promotion,paid_social,14533,556,3,1607.56,622.84,USD,622.84,0.00,3
+128,CMP-009,2026-01-24,Seasonal promotion,paid_social,35593,1848,3,346.20,178.10,USD,178.10,0.00,3
 129,CMP-009,2026-01-25,Seasonal promotion,paid_social,68686,2110,0,1672.89,0.00,USD,0.00,0.00,0
-130,CMP-009,2026-02-18,Seasonal promotion,paid_social,83082,5314,2,1301.04,151.14,USD,86.00,65.14,1
+130,CMP-009,2026-02-18,Seasonal promotion,paid_social,83082,5314,2,1301.04,151.14,USD,151.14,0.00,2
 131,CMP-009,2026-03-04,Seasonal promotion,paid_social,60734,4212,1,1652.08,35.96,USD,35.96,0.00,1
 132,CMP-009,2026-03-09,Seasonal promotion,paid_social,47245,1113,3,676.47,406.78,USD,406.78,0.00,3
 133,CMP-009,2026-04-15,Seasonal promotion,paid_social,17990,1199,2,1152.48,158.63,USD,158.63,0.00,2
 134,CMP-009,2026-05-02,Seasonal promotion,paid_social,35759,212,0,355.52,0.00,USD,0.00,0.00,0
+135,CMP-009,2026-06-21,Seasonal promotion,paid_social,82792,1543,1,1248.37,149.97,USD,149.97,0.00,1
 136,CMP-010,2026-01-05,Product awareness,display,66085,954,1,1401.80,24.13,USD,24.13,0.00,1
 137,CMP-010,2026-02-02,Product awareness,display,22410,969,3,49.81,226.89,USD,226.89,0.00,3
 138,CMP-010,2026-02-03,Product awareness,display,84139,4010,1,290.20,119.41,USD,119.41,0.00,1
@@ -149,19 +151,19 @@ source_row_number,campaign_id,activity_date,campaign_name,channel,impressions,cl
 150,CMP-010,2026-06-20,Product awareness,display,35623,1990,2,1574.71,357.74,USD,357.74,0.00,2
 151,CMP-011,2026-01-30,Customer win-back,email,42793,288,1,167.22,46.26,USD,46.26,0.00,1
 152,CMP-011,2026-02-03,Customer win-back,email,21132,1287,1,300.49,81.11,USD,81.11,0.00,1
-153,CMP-011,2026-02-07,Customer win-back,email,26895,1606,1,1198.19,47.88,USD,0.00,47.88,0
-154,CMP-011,2026-02-14,Customer win-back,email,70376,3442,2,894.04,273.91,USD,185.45,88.46,1
+153,CMP-011,2026-02-07,Customer win-back,email,26895,1606,1,1198.19,47.88,USD,47.88,0.00,1
+154,CMP-011,2026-02-14,Customer win-back,email,70376,3442,2,894.04,273.91,USD,273.91,0.00,2
 155,CMP-011,2026-02-24,Customer win-back,email,84660,5434,1,1339.88,76.96,USD,76.96,0.00,1
 156,CMP-011,2026-02-28,Customer win-back,email,60227,735,1,179.84,90.46,USD,90.46,0.00,1
-157,CMP-011,2026-03-05,Customer win-back,email,59655,1087,3,35.48,724.84,USD,197.54,527.30,1
-158,CMP-011,2026-03-07,Customer win-back,email,79098,4053,2,1701.47,165.12,USD,0.00,165.12,0
+157,CMP-011,2026-03-05,Customer win-back,email,59655,1087,3,35.48,724.84,USD,724.84,0.00,3
+158,CMP-011,2026-03-07,Customer win-back,email,79098,4053,2,1701.47,165.12,USD,165.12,0.00,2
 159,CMP-011,2026-04-05,Customer win-back,email,40406,1014,0,1178.11,0.00,USD,0.00,0.00,0
 160,CMP-011,2026-04-15,Customer win-back,email,21379,1367,0,922.54,0.00,USD,0.00,0.00,0
 161,CMP-011,2026-05-02,Customer win-back,email,54829,2430,0,1262.01,0.00,USD,0.00,0.00,0
 162,CMP-011,2026-05-03,Customer win-back,email,82405,4431,2,1460.72,181.31,USD,181.31,0.00,2
 163,CMP-011,2026-05-07,Customer win-back,email,36537,910,1,824.52,208.24,USD,208.24,0.00,1
 164,CMP-011,2026-05-17,Customer win-back,email,70736,2581,2,937.14,219.65,USD,219.65,0.00,2
-165,CMP-011,2026-06-12,Customer win-back,email,7253,188,1,210.03,67.11,USD,0.00,67.11,0
+165,CMP-011,2026-06-12,Customer win-back,email,7253,188,1,210.03,67.11,USD,67.11,0.00,1
 166,CMP-012,2026-01-27,Creator partnership,affiliate,82313,4004,2,1725.33,208.99,USD,208.99,0.00,2
 167,CMP-012,2026-01-29,Creator partnership,affiliate,8490,45,0,1308.32,0.00,USD,0.00,0.00,0
 168,CMP-012,2026-01-31,Creator partnership,affiliate,69502,1886,0,580.79,0.00,USD,0.00,0.00,0
@@ -169,10 +171,11 @@ source_row_number,campaign_id,activity_date,campaign_name,channel,impressions,cl
 170,CMP-012,2026-03-04,Creator partnership,affiliate,33065,1750,0,369.61,0.00,USD,0.00,0.00,0
 171,CMP-012,2026-03-22,Creator partnership,affiliate,59084,979,0,1276.80,0.00,USD,0.00,0.00,0
 172,CMP-012,2026-03-29,Creator partnership,affiliate,28123,755,2,1787.57,86.07,USD,86.07,0.00,2
+173,CMP-012,2026-04-20,Creator partnership,affiliate,76523,4079,2,1202.96,121.97,USD,121.97,0.00,2
 174,CMP-012,2026-05-20,Creator partnership,affiliate,41858,1754,3,453.45,207.45,USD,207.45,0.00,3
 175,CMP-012,2026-05-21,Creator partnership,affiliate,61844,3046,0,1548.32,0.00,USD,0.00,0.00,0
-176,CMP-012,2026-05-26,Creator partnership,affiliate,75522,511,1,1001.69,37.12,USD,0.00,37.12,0
-177,CMP-012,2026-06-17,Creator partnership,affiliate,42874,410,3,1713.24,365.92,USD,290.22,75.70,2
+176,CMP-012,2026-05-26,Creator partnership,affiliate,75522,511,1,1001.69,37.12,USD,37.12,0.00,1
+177,CMP-012,2026-06-17,Creator partnership,affiliate,42874,410,3,1713.24,365.92,USD,365.92,0.00,3
 178,CMP-012,2026-06-20,Creator partnership,affiliate,69186,94,2,1264.47,157.67,USD,157.67,0.00,2
 179,CMP-012,2026-06-25,Creator partnership,affiliate,35557,2329,0,1356.71,0.00,USD,0.00,0.00,0
 180,CMP-012,2026-06-27,Creator partnership,affiliate,86405,3100,0,106.71,0.00,USD,0.00,0.00,0
