@@ -1,5 +1,7 @@
 # E-Commerce DataOps Automation
 
+[![Python 3.14.6 tests](https://github.com/aymanibrahim/ecommerce-dataops-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/aymanibrahim/ecommerce-dataops-automation/actions/workflows/tests.yml)
+
 <img src="screenshots/o1_overview.jpeg" alt="Overview" width="1000">
 
 **An End-to-End Data Integration, Data Quality and KPI Automation Project**
@@ -7,6 +9,15 @@
 *Applying DataOps principles to transform disconnected e-commerce data into reliable business insights.*
 
 This project uses synthetic sales, customer, product, and marketing CSVs to demonstrate traceable data validation, accepted/rejected record handling, SQLite storage, reconciled KPIs, an interactive dashboard, and deterministic reporting workflows.
+
+| Check | Result |
+|---|---|
+| Python version | 3.14.6 |
+| Test suite | Passing |
+| Dependency check | Passing |
+| Compile check | Passing |
+| Synthetic data only | Yes |
+| Streamlit demo | Available |
 
 > **Scope:** 
 
