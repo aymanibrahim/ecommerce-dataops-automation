@@ -14,15 +14,7 @@ The core `run_pipeline()` function remains independent of automation providers. 
 
 ## Implemented architecture
 
-```mermaid
-flowchart LR
-    A[Four CSV exports] --> B[Archive and validate]
-    B --> C[Rejected rows and reasons]
-    B --> D[Clean data and verify orders]
-    D --> E[(SQLite and CSV reports)]
-    E --> F[Streamlit dashboard]
-    E --> G[Automated summaries]
-```
+<img src="../screenshots/a1_architecture.png" alt="Architecture" width="1000">
 
 ## ETL lifecycle
 
