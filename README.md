@@ -1,18 +1,10 @@
 # E-Commerce DataOps & AI Automation Platform
 
-```mermaid
-flowchart LR
-    A[CSV exports] --> B[Archive and validate]
-    B --> C[Rejected rows and reasons]
-    B --> D[Clean data and verify orders]
-    D --> E[(SQLite and CSV reports)]
-    E --> F[Streamlit dashboard]
-    E --> G[Automated summaries]
-```
+<img src="screenshots/o1_overview.jpeg" alt="Overview" width="1000">
 
 **An End-to-End Data Engineering Project for E-Commerce Data Integration.**
 
-*Applying DataOps principles to transform disconnected commerce data into reliable business insights.*
+*Applying DataOps principles to transform disconnected e-commerce data into reliable business insights.*
 
 This project uses synthetic sales, customer, product, and marketing CSVs to demonstrate traceable data validation, accepted/rejected record handling, SQLite storage, reconciled KPIs, an interactive dashboard, and deterministic reporting workflows.
 
@@ -35,15 +27,7 @@ The core `run_pipeline()` function is independent of Manus, n8n, and external LL
 
 ## Workflow
 
-```mermaid
-flowchart LR
-    A[CSV exports] --> B[Archive and validate]
-    B --> C[Rejected rows and reasons]
-    B --> D[Clean data and verify orders]
-    D --> E[(SQLite and CSV reports)]
-    E --> F[Streamlit dashboard]
-    E --> G[Automated summaries]
-```
+<img src="screenshots/w1_workflow.png" alt="Workflow" width="1000">
 
 Parsed/staging frames are held in memory; a persisted typed staging table is not implemented. The dashboard is read-only: it does not upload data or start ETL. See [architecture](docs/architecture.md) for implemented layers, SQLite objects, and integration boundaries.
 
