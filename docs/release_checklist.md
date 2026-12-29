@@ -1,4 +1,4 @@
-# E-Commerce DataOps & AI Automation Platform — Release Checklist
+# E-Commerce DataOps Platform — Release Checklist
 
 ## Current release state
 

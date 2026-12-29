@@ -1,4 +1,4 @@
-"""CSV contracts and file-level schema checks for E-Commerce DataOps & AI Automation Platform."""
+"""CSV contracts and file-level schema checks for E-Commerce DataOps Platform."""
 
 from __future__ import annotations
 

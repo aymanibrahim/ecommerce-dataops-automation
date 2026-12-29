@@ -1,4 +1,4 @@
-# E-Commerce DataOps & AI Automation Platform — Setup and Deployment
+# E-Commerce DataOps Platform — Setup and Deployment
 
 All project commands use the uv-managed **Python 3.14.6** interpreter. The version is pinned in `.python-version` and constrained in `pyproject.toml`; `uv.lock` is the dependency source of truth. All supplied records are synthetic. Do not use client or customer data.
 

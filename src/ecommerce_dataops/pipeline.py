@@ -1,4 +1,4 @@
-"""CLI orchestration for the E-Commerce DataOps & AI Automation Platform core ETL pipeline."""
+"""CLI orchestration for the E-Commerce DataOps Platform core ETL pipeline."""
 
 from __future__ import annotations
 

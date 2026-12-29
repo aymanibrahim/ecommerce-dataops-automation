@@ -1,4 +1,4 @@
-# Contributing to E-Commerce DataOps & AI Automation Platform
+# Contributing to E-Commerce DataOps Platform
 
 This is a synthetic-data project for e-commerce data integration. Contributions should preserve reproducibility, explain limitations, and avoid unnecessary services or dependencies.
 

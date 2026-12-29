@@ -1,8 +1,8 @@
-# E-Commerce DataOps & AI Automation Platform
+# E-Commerce DataOps Platform
 
 <img src="screenshots/o1_overview.jpeg" alt="Overview" width="1000">
 
-**An End-to-End Data Engineering Project for E-Commerce Data Integration.**
+**An End-to-End Data Integration, Data Quality and KPI Automation Project**
 
 *Applying DataOps principles to transform disconnected e-commerce data into reliable business insights.*
 

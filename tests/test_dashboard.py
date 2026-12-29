@@ -91,7 +91,7 @@ def test_app_has_five_sections_filters_downloads_and_runs_without_database(monke
     with caplog.at_level(logging.WARNING, logger="streamlit"):
         app = AppTest.from_file(str(APP), default_timeout=30).run()
     assert not app.exception
-    assert [element.value for element in app.title] == ["E-Commerce DataOps & AI Automation Platform"]
+    assert [element.value for element in app.title] == ["E-Commerce DataOps Platform"]
     assert len(app.tabs) == 5
     assert len(app.metric) >= 15
     assert len(app.get("download_button")) >= 6
