@@ -1,4 +1,4 @@
-# E-Commerce DataOps Platform — Limitations and Future Work
+# E-Commerce DataOps Automation — Limitations and Future Work
 
 ## Current scope
 

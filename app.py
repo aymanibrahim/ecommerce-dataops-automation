@@ -1,4 +1,4 @@
-"""Streamlit entrypoint for E-Commerce DataOps Platform."""
+"""Streamlit entrypoint for E-Commerce DataOps Automation."""
 
 from __future__ import annotations
 

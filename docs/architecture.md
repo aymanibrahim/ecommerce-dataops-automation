@@ -1,4 +1,4 @@
-# E-Commerce DataOps Platform — Architecture
+# E-Commerce DataOps Automation — Architecture
 
 **An End-to-End Data Integration, Data Quality and KPI Automation Project**
 

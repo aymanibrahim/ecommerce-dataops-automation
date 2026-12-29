@@ -1,4 +1,4 @@
-# E-Commerce DataOps Platform
+# E-Commerce DataOps Automation
 
 <img src="screenshots/o1_overview.jpeg" alt="Overview" width="1000">
 
@@ -17,6 +17,17 @@ This project uses synthetic sales, customer, product, and marketing CSVs to demo
 > Manus and n8n remain optional integrations; this repository includes screenshots documenting the Manus event-summary interface, while the webhook adapter remains user-configured. 
 
 > GitHub Actions has been executed remotely; the latest screenshot-only commit exposed generated-output drift and failed one dashboard assertion, corrected in the follow-up commit. No client outcomes or production-readiness claims are made.
+
+## Quickstart
+
+1. Install dependencies with `uv`.
+2. Generate the reproducible synthetic datasets.
+3. Run the ETL pipeline.
+4. Launch the Streamlit dashboard.
+5. Inspect rejected records, KPI reconciliation, and downloadable reports.
+
+The hosted demo uses synthetic CSV reports and is available at:
+https://ecommerce-dataops-automation.streamlit.app/
 
 ## Business problem and objectives
 | sales | customers |

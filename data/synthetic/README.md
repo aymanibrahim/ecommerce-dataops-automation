@@ -1,6 +1,6 @@
-# E-Commerce DataOps Platform — Synthetic E-Commerce Datasets
+# E-Commerce DataOps Automation — Synthetic E-Commerce Datasets
 
-This folder contains reproducible, entirely synthetic fixtures for the E-Commerce DataOps Platform. No real customer, business, or campaign data is used. Python's standard library is sufficient; no external package is required.
+This folder contains reproducible, entirely synthetic fixtures for the E-Commerce DataOps Automation. No real customer, business, or campaign data is used. Python's standard library is sufficient; no external package is required.
 
 ## Generate and verify
 

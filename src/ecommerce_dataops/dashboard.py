@@ -1,4 +1,4 @@
-"""Streamlit user interface for the E-Commerce DataOps Platform."""
+"""Streamlit user interface for the E-Commerce DataOps Automation."""
 
 from __future__ import annotations
 
@@ -423,13 +423,13 @@ def _render_exports(data: DashboardData) -> None:
 
 def main() -> None:
     # Streamlit reruns the entry point but may reuse the imported dashboard module.
-    st.set_page_config(page_title="E-Commerce DataOps Platform", layout="wide")
+    st.set_page_config(page_title="E-Commerce DataOps Automation", layout="wide")
     st.markdown(_DASHBOARD_STYLE, unsafe_allow_html=True)
     output_dir = Path(os.environ.get("DATAOPS_OUTPUT_DIR", ROOT / "outputs"))
     database_path = Path(
         os.environ.get("DATAOPS_DATABASE_PATH", ROOT / "data" / "ecommerce_dataops_automation.sqlite3")
     )
-    st.title("E-Commerce DataOps Platform")
+    st.title("E-Commerce DataOps Automation")
     st.markdown("An End-to-End Data Integration, Data Quality and KPI Automation Project")
     st.caption("Applying DataOps principles to transform disconnected commerce data into reliable business insights.")
     try:
