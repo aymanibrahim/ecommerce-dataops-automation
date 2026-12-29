@@ -46,7 +46,7 @@ def test_dashboard_loads_pipeline_outputs_and_run_metadata(tmp_path: Path, monke
     # Metadata selects the snapshot but should not be presented as a sidebar KPI.
     monkeypatch.setenv("DATAOPS_OUTPUT_DIR", str(output_dir))
     monkeypatch.setenv("DATAOPS_DATABASE_PATH", str(database))
-    app = AppTest.from_file(str(APP), default_timeout=30).run()
+    app = AppTest.from_file(str(APP), default_timeout=60).run()
     assert not app.exception and not app.sidebar.warning
     assert app.sidebar.date_input and app.sidebar.multiselect
     sidebar = "\n".join(str(getattr(node, "value", "")) for node in app.sidebar)

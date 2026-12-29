@@ -1,38 +1,156 @@
 # E-Commerce DataOps Automation — Release Checklist
 
-## Current release state
+## Release scope
 
-The public GitHub repository is [aymanibrahim/ecommerce-dataops-automation](https://github.com/aymanibrahim/ecommerce-dataops-automation). The public Streamlit Community Cloud demo is [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/). The screenshot commit `63afe33` is already on the existing `main` branch. This follow-up is prepared locally on that same clone; creating another repository is unnecessary.
+This checklist describes a project release of the public repository [aymanibrahim/ecommerce-dataops-automation](https://github.com/aymanibrahim/ecommerce-dataops-automation). The associated Streamlit demonstration is [ecommerce-dataops-automation.streamlit.app](https://ecommerce-dataops-automation.streamlit.app/).
 
-The project uses synthetic data only and pins local development to uv-managed Python 3.14.6. Community Cloud selects Python 3.14; the exact hosted patch version has not been independently verified. GitHub Actions has completed a remote run: the screenshot commit `63afe33` failed in the test step because tracked generated outputs changed the expected advertising expenditure; the follow-up restores the seeded exports before creating the Manus automation documentation commit.
+The project uses synthetic data only. It is a local, single-user batch ETL and reporting demonstration. It is not a production-ready service and does not claim real client processing, measured business savings, durable hosted storage or production authentication.
 
-## Verified local quality gates
+## Current validation summary
 
-- [x] Synthetic source data, identifiers, generator seed, and intentional quality issues are documented.
-- [x] The pipeline preserves raw inputs and rejected-row lineage.
-- [x] `.python-version` pins 3.14.6, `pyproject.toml` constrains the supported Python minor, and `uv.lock` records resolved dependencies.
-- [x] The seeded synthetic fixture contains 2,140 source rows; the prior local test evidence records 2,006 accepted and 134 rejected rows, with 142 issue findings.
-- [x] The dashboard displays synthetic marketing expenditure as `USD 172,003.82` and provides the marketing reconciliation download.
-- [x] A missing SQLite file is a supported CSV-only mode: the UI presents an informational note without exposing the mounted filesystem path or asking visitors to rerun ETL.
-- [x] Full suite: 94 passed in 14.07 seconds under CPython 3.14.6; `compileall` succeeded; `uv pip check` reported 39 compatible packages. Results are recorded in `tests/README.md`.
+The current documented validation evidence is:
 
-## Repository and commit checks
+| Check | Result |
+|---|---|
+| Python runtime | CPython 3.14.6 |
+| Dependency manager | uv with locked dependencies |
+| Full local Pytest suite | 94 passed in 13.85 seconds on the latest run; three consecutive runs passed |
+| Compilation | `compileall` completed without errors |
+| Dependency integrity | `uv pip check` passed; 39 compatible packages recorded |
+| Synthetic source rows | 2,140 |
+| Accepted / rejected rows | 2,006 accepted / 134 rejected |
+| Quality findings | 142 findings |
+| Dashboard marketing spend | USD 172,003.82 in the seeded snapshot |
+| Marketing reconciliation | USD 21,385.96 matched to 230 unique completed orders |
+| Streamlit demo | Available at the public URL |
 
-- [x] Confirm the existing public repository and `main` branch rather than initializing a new history.
-- [x] Use a clone of the existing remote; no new repository is being created.
-- [x] Review `git status --short`, `git diff --cached --check`, and the staged file list before committing.
-- [x] Confirm the staged changes contain only application code, tests, and documentation; no secrets, raw runtime inputs, local SQLite databases, caches, run snapshots, or ZIP bundles are included.
-- [x] Commit the tested fallback correction locally with the requested message: `Handel database warning`.
-- [x] Keep this change unpushed; a push was not requested.
+The validation figures describe the seeded synthetic fixture. They are not client outcomes.
 
-## Streamlit Community Cloud
+## Pre-release checks
 
-The public app URL responds to a basic page request. The deployment uses the public repository, branch `main`, root entrypoint `app.py`, and committed synthetic reports under `outputs/`. The local SQLite database is ignored and absent in Cloud; the dashboard should use CSV fallback and show an informational note. Cloud storage is not durable business storage.
+- [ ] Confirm the working tree contains only intended changes: `git status --short`.
+- [ ] Review the staged diff: `git diff --cached --check` and `git diff --cached --stat`.
+- [ ] Confirm no `.env`, API keys, credentials, local databases, virtual environments, caches, ZIP bundles or private data are staged.
+- [ ] Confirm all datasets and identifiers are synthetic.
+- [ ] Run the locked Python 3.14.6 checks from the repository root:
 
-- [x] Confirm the app URL and repository/entrypoint coordinates.
-- [x] Document the expected CSV-only behavior when SQLite is absent.
-- [ ] Verify all five tabs, filters, charts, and downloads in the hosted browser after the code change is pushed.
-- [ ] Check Community Cloud build logs for the exact hosted Python patch version if strict 3.14.6 patch-level compliance is required.
-- [ ] Never deploy real customer or business data without a separate privacy, access, retention, and persistence review.
+```bash
+uv sync --python 3.14.6 --locked --group dev
+uv run --python 3.14.6 python -m pytest -q
+uv run --python 3.14.6 python -m compileall -q .
+uv pip check --python .venv/bin/python
+```
 
-The project is a synthetic portfolio demonstration, not a production-ready service. Account-specific Manus/n8n delivery, hosted interaction after the follow-up change, and durable storage remain outside the checks above. The repository now includes captured synthetic Manus screenshots as documentation evidence.
+For Windows PowerShell, use `uv pip check --python .venv\Scripts\python.exe`.
+
+- [ ] Confirm the dashboard fallback behavior remains neutral when SQLite is absent.
+- [ ] Confirm generated outputs are reproducible from the documented synthetic generator and pipeline commands.
+- [ ] Confirm the ETL-backed Streamlit AppTest uses a 60-second timeout to allow for slower CI runners; this is a test budget only and does not change application behavior.
+- [ ] Confirm README, setup guide, KPI definitions, data-quality rules, project limitations and automation documentation match the implementation.
+- [ ] Confirm the live Streamlit URL is available before linking it in release communications.
+- [ ] Review the editable PPTX, PDF, LinkedIn post, technical deep dive and presentation script if they are part of the project package.
+
+## Release commit and tag
+
+Use a release commit that contains only the reviewed project changes. Replace the example commit message if the release has a more specific purpose.
+
+```bash
+git status --short
+git add README.md docs/ tests/ src/ app.py pyproject.toml uv.lock requirements.txt .github/ screenshots/
+git diff --cached --check
+git commit -m "Prepare v0.2.0 project release"
+```
+
+Create an annotated tag after the release commit has passed the local checks:
+
+```bash
+git tag -a v0.2.0 -m "E-Commerce DataOps Automation v0.2.0"
+git show --stat --oneline v0.2.0
+```
+
+Push the commit and tag to the existing remote:
+
+```bash
+git push origin main
+git push origin v0.2.0
+```
+
+If the repository uses a different release branch, replace `main` with that branch. Do not force-push a release tag. If `v0.2.0` already exists remotely, stop and inspect the existing release instead of moving the tag.
+
+## GitHub Release creation
+
+### Browser procedure
+
+1. Open the repository on GitHub.
+2. Select **Releases** and choose **Draft a new release**.
+3. Select the existing tag `v0.2.0`. If the tag is not listed, confirm that `git push origin v0.2.0` completed successfully.
+4. Set the release title to `E-Commerce DataOps Automation v0.2.0`.
+5. Use the validation summary below as the release description.
+6. Attach the project PDF if the repository release is intended to distribute it. Attach the editable PPTX only if the repository's distribution policy permits binary project assets.
+7. Keep **Set as a pre-release** selected if the release is being used for review only. Clear it for the intended public project release.
+8. Review the tag, commit, description and attachments.
+9. Select **Publish release**.
+10. Open the published release URL and confirm that the tag points to the intended commit.
+
+### Optional GitHub CLI procedure
+
+If `gh` is installed and authenticated for this repository:
+
+```bash
+gh auth status
+gh release create v0.2.0 \
+  --title "E-Commerce DataOps Automation v0.2.0" \
+  --notes-file /tmp/ecommerce-dataops-v0.2.0-notes.md
+```
+
+Create `/tmp/ecommerce-dataops-v0.2.0-notes.md` from the template below before running the command. Add `--draft` for a draft release or `--prerelease` for a review release. Review the repository and tag names before executing any command that publishes externally.
+
+## GitHub Release description template
+
+```markdown
+## E-Commerce DataOps Automation v0.2.0
+
+project release of a synthetic-data E-Commerce DataOps pipeline and Streamlit dashboard.
+
+### Included capabilities
+
+- Multi-source CSV ingestion for sales, customers, products and marketing.
+- Raw-byte preservation and SHA-256 tracking.
+- Explicit schema and data-quality validation.
+- Accepted/rejected record separation with source-row lineage.
+- Referential integrity and currency-policy checks.
+- SQLite persistence and CSV report snapshots.
+- Reconciled sales KPIs and marketing revenue verification.
+- Deterministic reporting workflows and optional webhook boundaries.
+- Streamlit dashboard with data-quality and export sections.
+- Pytest suite and GitHub Actions CI.
+
+### Validation summary
+
+- Python: CPython 3.14.6.
+- Tests: 94 passed locally in 13.85 seconds on the latest run; three consecutive runs passed.
+- Compilation: passed.
+- Dependency check: passed; 39 compatible packages recorded.
+- Synthetic fixture: 2,140 source rows; 2,006 accepted; 134 rejected; 142 findings.
+- Marketing reconciliation: USD 21,385.96 matched to 230 unique completed orders.
+
+### Scope
+
+This is a synthetic-data project demonstration. It does not claim real client processing, measured business savings or production readiness. Browser uploads, run-history selection, production authentication, live third-party connectors and durable multi-user hosted storage remain outside the implemented scope.
+
+Live demo: https://ecommerce-dataops-automation.streamlit.app/
+```
+
+## Post-release checks
+
+- [ ] Confirm the GitHub Release is published from the intended `v0.2.0` tag.
+- [ ] Confirm GitHub Actions is green for the tagged commit.
+- [ ] Confirm the live Streamlit app remains available.
+- [ ] Confirm the release description contains the synthetic-data and limitation disclosures.
+- [ ] Confirm attached PDF/PPTX files open successfully if included.
+- [ ] Record the release URL and final commit SHA in the project notes.
+- [ ] Do not publish real customer data, private databases, secrets or credentials.
+
+## Known boundaries
+
+The hosted Streamlit app is read-only and may use committed synthetic CSV reports when SQLite is unavailable. Community Cloud storage is not durable business storage. Optional Manus and n8n integrations require user-configured authentication and are not required for the core pipeline.
