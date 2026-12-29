@@ -350,6 +350,9 @@ The public Streamlit Community Cloud demo is available at:
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ecommerce-dataops-automation.streamlit.app)
 
+
+<img src="screenshots/s1_streamlit_app.png" alt="Executive Overview" width="1000"> 
+
 The hosted app uses the committed synthetic CSV reports in `outputs/`. 
 
 The local SQLite database is intentionally not committed; when it is absent, the sidebar explains that CSV reports are being used. 
