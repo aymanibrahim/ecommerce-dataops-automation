@@ -314,7 +314,7 @@ See [`tests/README.md`](tests/README.md) for coverage and observed results.
 
 Keep generated compatibility exports aligned with the seeded fixtures; otherwise dashboard regression assertions can fail even when the source code is unchanged.
 
-## Screenshots
+## Streamlit dashboard
 
 These screenshots show the local Streamlit dashboard with the synthetic demonstration data. The cards resize with the available space and follow the active theme.
 
