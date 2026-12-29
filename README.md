@@ -107,7 +107,7 @@ Daily revenue, sales by channel/category, top products, order status, and campai
 
 These screenshots show the local Streamlit dashboard with the synthetic demonstration data. The cards resize with the available space and follow the active theme.
 
-| Dashboard tab | Screenshots |
+| Dashboard tab | Screenshot |
 |---|---|
 | Executive Overview | <img src="screenshots/01_Executive_overview.png" alt="Executive Overview" width="800"> |
 | Sales Analytics: Revenue Trends| <img src="screenshots/02_Sales_analytics_1.png" alt="Sales Analytics 1" width="800"> |
@@ -132,7 +132,7 @@ They are evidence of the captured interface only; the local Python adapter remai
 | Update details and event envelope | <img src="screenshots/m2_manus_update_details.png" alt="Manus event details showing pipeline, data quality, KPI, and automation events" width="500"> |
 | Manage trigger and safety instruction | <img src="screenshots/m3_manus_manage_triggers.png" alt="Manus Manage view showing the active E-Commerce DataOps event trigger" width="500"> |
 
-### Hosted demo
+### Streamlit App demo
 
 The public Streamlit Community Cloud demo is available at:
 
