@@ -27,7 +27,7 @@ This project uses synthetic sales, customer, product, and marketing CSVs to demo
 
 > Manus and n8n remain optional integrations; this repository includes screenshots documenting the Manus event-summary interface, while the webhook adapter remains user-configured. 
 
-> GitHub Actions has been executed remotely; the latest screenshot-only commit exposed generated-output drift and failed one dashboard assertion, corrected in the follow-up commit. No client outcomes or production-readiness claims are made.
+> The repository uses GitHub Actions to verify Python 3.14.6 compatibility, dependency integrity, compilation, synthetic schema validation, and the full Pytest suite.
 
 ## Quickstart
 
