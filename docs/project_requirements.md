@@ -4,6 +4,22 @@
 **Scope:** A small, single-user e-commerce data consolidation and reporting MVP
 **Data policy:** Project fixtures, tests, screenshots, and demonstrations use synthetic data only.
 
+## Implementation status at a glance
+
+The requirements below describe the product scope and future acceptance goals. The table separates capabilities delivered in the current MVP from deferred or explicitly unimplemented features.
+
+| Capability | Status |
+|---|---|
+| Fixed-name CSV ingestion | Implemented |
+| Data-quality validation | Implemented |
+| Rejected-row lineage | Implemented |
+| SQLite persistence | Implemented |
+| Streamlit dashboard | Implemented |
+| Browser file upload | Deferred |
+| Run-history selector | Deferred |
+| Typed staging table | Deferred |
+| Production authentication | Not implemented |
+
 ## Business problem
 
 An e-commerce SME receives sales, customer, product, and marketing data in separate CSV files. The files may use inconsistent values or contain duplicates, missing keys, invalid dates, and broken references. Management needs one repeatable process that preserves source evidence, identifies bad records, and produces business KPIs from accepted data.
